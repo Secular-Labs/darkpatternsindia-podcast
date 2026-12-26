@@ -1,0 +1,299 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.540
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com.
+
+00:00:07.970 --> 00:00:10.910
+This is episode eleven: Dark patterns audit.
+
+00:00:11.200 --> 00:00:12.880
+What we do, and how to get help.
+
+00:00:13.340 --> 00:00:18.210
+This episode is read by a computer-generated voice, from a script written by our team.
+
+00:00:18.983 --> 00:00:21.060
+This is the last episode of the season.
+
+00:00:21.400 --> 00:00:23.910
+And it starts with something you may not expect from us.
+
+00:00:24.200 --> 00:00:25.990
+You can do your self-audit yourself.
+
+00:00:26.450 --> 00:00:30.970
+The rule does not ask you to hire anyone, and episodes one to ten are the guide.
+
+00:00:31.420 --> 00:00:40.105
+But if you would like a second pair of eyes, or you do not have the time, this episode explains in detail what we do, what we do not do, and how to get help.
+
+00:00:41.056 --> 00:00:42.350
+First, who we are.
+
+00:00:42.730 --> 00:00:51.020
+Dark Patterns India is a private service of DJAX Technologies Private Limited, an Indian company registered in two thousand and eight.
+
+00:00:51.450 --> 00:00:53.510
+It is developed by Secular Labs.
+
+00:00:53.720 --> 00:00:55.210
+And here is what we are not.
+
+00:00:55.440 --> 00:01:00.130
+We are not a government body, and we do not act for the consumer protection authority.
+
+00:01:00.480 --> 00:01:01.890
+We are not a law firm.
+
+00:01:02.240 --> 00:01:03.950
+And we do not certify anyone.
+
+00:01:04.360 --> 00:01:10.618
+If somebody tells you that they are the official auditor for this rule, ask them to show you where the rule says so.
+
+00:01:11.499 --> 00:01:14.230
+A lot of what we do is free, and needs no sign-up.
+
+00:01:14.560 --> 00:01:16.240
+There is a free scan of your website.
+
+00:01:16.580 --> 00:01:20.230
+There is a page on each of the thirteen patterns, with examples and fixes.
+
+00:01:20.720 --> 00:01:24.040
+The rules are there in plain words, with links to the official text.
+
+00:01:24.400 --> 00:01:30.830
+We have guides by industry, and guides for Shopify, WooCommerce, Magento, Wix and custom-built sites.
+
+00:01:31.270 --> 00:01:37.150
+You can also read a sample certificate, a sample report, and our own studies of Indian online stores.
+
+00:01:37.997 --> 00:01:40.410
+The best place to start is the free scan.
+
+00:01:40.740 --> 00:01:44.860
+It reads up to five public pages, and up to four policy pages.
+
+00:01:45.280 --> 00:01:51.810
+It tells you how many possible problems it saw, shows two of them in full, and lists the business details that it found.
+
+00:01:52.250 --> 00:01:53.480
+But know its limits.
+
+00:01:53.680 --> 00:01:56.140
+It does not go through your cart or checkout.
+
+00:01:56.460 --> 00:02:00.070
+It cannot see pages behind a sign-in, or mobile apps.
+
+00:02:00.450 --> 00:02:03.560
+It cannot know whether a message like only two left is true.
+
+00:02:03.810 --> 00:02:05.450
+And no person has reviewed it.
+
+00:02:05.750 --> 00:02:09.130
+So a clean free scan does not mean that everything is fine.
+
+00:02:09.420 --> 00:02:10.449
+It is a first look.
+
+00:02:11.496 --> 00:02:14.530
+If you want more than the free scan, choose the check that fits.
+
+00:02:14.860 --> 00:02:17.130
+For your own website, there is the basic audit.
+
+00:02:17.430 --> 00:02:20.660
+If you have a cart or a booking flow, add the buyer path check.
+
+00:02:21.020 --> 00:02:23.780
+We go through it like a buyer, and stop before payment.
+
+00:02:24.200 --> 00:02:28.150
+For an Android or iPhone app, a person tests it on a real phone.
+
+00:02:28.360 --> 00:02:31.430
+And if you sell only on a marketplace, we check your listings.
+
+00:02:31.840 --> 00:02:34.809
+The plans page has the current details and prices.
+
+00:02:35.487 --> 00:02:38.700
+Now a point that many sellers of audits would rather not say.
+
+00:02:39.170 --> 00:02:41.000
+No package tests everything.
+
+00:02:41.400 --> 00:02:45.300
+The free scan looks for parts of nine patterns, with software only.
+
+00:02:45.770 --> 00:02:52.090
+The basic audit tests those nine, a person reviews them, and we record your own answers on the other four.
+
+00:02:52.320 --> 00:02:58.930
+With the buyer path check, we test eleven, because bait and switch, and drip pricing, show up on the way to payment.
+
+00:02:59.440 --> 00:03:04.190
+The last two, disguised advertisements and rogue malware, always need your answer.
+
+00:03:04.620 --> 00:03:08.913
+The app check covers all thirteen, tested by us or answered by you.
+
+00:03:09.986 --> 00:03:10.650
+What do you get?
+
+00:03:10.670 --> 00:03:12.460
+A report that your team can act on.
+
+00:03:12.840 --> 00:03:17.110
+For each finding, it shows what we saw, with a screenshot, the page and the time.
+
+00:03:17.450 --> 00:03:19.850
+It says which pattern or rule it relates to.
+
+00:03:20.150 --> 00:03:22.600
+And it gives the exact change that we suggest.
+
+00:03:22.900 --> 00:03:25.250
+It also says what we could not check, and why.
+
+00:03:25.550 --> 00:03:29.580
+Your own answers are kept apart from what we saw, so nobody can mix them up.
+
+00:03:29.980 --> 00:03:33.502
+There is a sample report on our website, for a store that we made up.
+
+00:03:34.493 --> 00:03:36.150
+An audit has five steps.
+
+00:03:36.420 --> 00:03:41.560
+One: you order, and show us that the website is yours, with a small file or a tag.
+
+00:03:42.080 --> 00:03:46.150
+Two: we check your pages, and a person reviews every finding.
+
+00:03:46.570 --> 00:03:52.270
+You also answer questions about things that we cannot see from outside, such as how you handle complaints.
+
+00:03:52.540 --> 00:03:57.150
+Three: you get the report, within two working days of our seeing your payment and that proof.
+
+00:03:57.510 --> 00:04:01.580
+Four: you fix what we found, and we check again, once, within thirty days.
+
+00:04:02.040 --> 00:04:04.281
+Five: you sign your declaration.
+
+00:04:05.010 --> 00:04:08.140
+Now the part that most people ask about: the certificate.
+
+00:04:08.560 --> 00:04:12.190
+The rule asks you to display one, and it is your own declaration.
+
+00:04:12.570 --> 00:04:13.760
+Here is how we help.
+
+00:04:13.940 --> 00:04:15.120
+We prepare the draft.
+
+00:04:15.420 --> 00:04:21.170
+It has your business name, the website or app, the period that was checked, the date, and what was not covered.
+
+00:04:21.410 --> 00:04:27.040
+You read every line, sign it in your business's name, and display it, for example on your home page.
+
+00:04:27.450 --> 00:04:30.320
+We do not hand it over while a serious issue is open.
+
+00:04:30.670 --> 00:04:34.880
+It must be fixed first, or our reviewer must accept your explanation.
+
+00:04:35.350 --> 00:04:38.358
+An untrue certificate can hurt you more than a missing one.
+
+00:04:39.486 --> 00:04:41.540
+Some businesses do not have a developer.
+
+00:04:41.830 --> 00:04:43.620
+For them, there is Fix Assist.
+
+00:04:43.900 --> 00:04:48.790
+We can guide your developer on a call, or make the changes ourselves, with your approval for each one.
+
+00:04:49.250 --> 00:04:52.790
+A separate team makes the fixes, and not the reviewer who checks them.
+
+00:04:53.180 --> 00:04:59.330
+There is also monitoring: a regular scan of your public pages, and a reminder before your next yearly audit.
+
+00:04:59.770 --> 00:05:03.335
+Both are optional, and buying them does not change what we find.
+
+00:05:04.500 --> 00:05:05.920
+Now, what we will not do.
+
+00:05:06.170 --> 00:05:09.880
+We will not issue a government certificate, or a compliance certificate.
+
+00:05:10.250 --> 00:05:15.160
+We will not tell you that your website has no problems at all, because nobody can promise that.
+
+00:05:15.520 --> 00:05:17.150
+We will not publish your results.
+
+00:05:17.400 --> 00:05:20.600
+And we will not renew your plan or charge you automatically.
+
+00:05:21.000 --> 00:05:23.954
+It would be strange for us, of all people, to do that.
+
+00:05:24.986 --> 00:05:28.180
+If you are not sure what you need, you do not have to buy anything.
+
+00:05:28.580 --> 00:05:29.920
+Run the free scan.
+
+00:05:30.220 --> 00:05:32.630
+Look at the sample report, to see what you would get.
+
+00:05:32.810 --> 00:05:34.520
+Or ask us a question first.
+
+00:05:34.930 --> 00:05:38.000
+There is a short form on our website, and asking is free.
+
+00:05:38.310 --> 00:05:40.020
+That is the end of season one.
+
+00:05:40.300 --> 00:05:44.637
+We hope that it helps you to find a trick or two on your own site, before your customers do.
+
+00:05:45.492 --> 00:05:48.050
+One thing to remember about the yearly certificate.
+
+00:05:48.350 --> 00:05:49.910
+It is your own declaration.
+
+00:05:50.140 --> 00:05:52.630
+Your business makes it, and your business signs it.
+
+00:05:53.090 --> 00:05:56.190
+Nobody else can issue it for you, and that includes us.
+
+00:05:56.530 --> 00:06:02.840
+What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign.
+
+00:06:03.100 --> 00:06:09.750
+Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs.
+
+00:06:10.120 --> 00:06:14.970
+We are not a government website, and we do not issue government or compliance certificates.
+
+00:06:15.430 --> 00:06:22.380
+This episode is general information, not legal advice, so read the official rules, linked in the description.
+
+00:06:22.880 --> 00:06:23.926
+Thank you for listening.
+

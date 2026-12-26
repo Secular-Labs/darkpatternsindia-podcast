@@ -1,0 +1,224 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.520
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com.
+
+00:00:07.940 --> 00:00:10.930
+This is episode four: How to cancel autopay.
+
+00:00:11.330 --> 00:00:14.300
+What subscription websites and apps must make easy.
+
+00:00:14.720 --> 00:00:19.560
+This episode is read by a computer-generated voice, from a script written by our team.
+
+00:00:20.486 --> 00:00:26.580
+In India, people search for how to cancel autopay about three times as much as they search for dark patterns.
+
+00:00:26.930 --> 00:00:28.240
+Think about what that means.
+
+00:00:28.560 --> 00:00:30.510
+Joining a plan takes one tap.
+
+00:00:30.820 --> 00:00:32.260
+Leaving it takes a search.
+
+00:00:32.610 --> 00:00:37.580
+If your customers have to ask the internet how to leave you, something in the design is not working.
+
+00:00:37.950 --> 00:00:40.989
+We will help the customer first, and then look at your side.
+
+00:00:42.001 --> 00:00:46.270
+Here is how it works in one popular app, Google Pay, from Google's own help page.
+
+00:00:46.580 --> 00:00:48.750
+Open the app, and tap your profile picture.
+
+00:00:49.120 --> 00:00:51.080
+Choose autopay, and then the live tab.
+
+00:00:51.320 --> 00:00:52.930
+Tap the payment you want to stop.
+
+00:00:53.070 --> 00:00:54.530
+Choose cancel autopay.
+
+00:00:54.620 --> 00:00:55.730
+You can also pause it.
+
+00:00:56.060 --> 00:00:58.720
+Enter your UPI pin, and then check the status.
+
+00:00:59.070 --> 00:01:01.940
+Google says a loan payment cannot be cancelled this way.
+
+00:01:02.210 --> 00:01:03.950
+For that, you must go to the lender.
+
+00:01:04.280 --> 00:01:06.309
+Other payment apps have their own steps.
+
+00:01:06.982 --> 00:01:08.570
+One warning for customers.
+
+00:01:08.910 --> 00:01:11.760
+Autopay and the subscription are two different things.
+
+00:01:12.080 --> 00:01:14.350
+Autopay is the permission to take money.
+
+00:01:14.670 --> 00:01:17.150
+The subscription is your agreement with the business.
+
+00:01:17.460 --> 00:01:19.680
+Stopping the payment may not end the plan.
+
+00:01:19.920 --> 00:01:23.930
+So cancel with the business as well, and keep the message that confirms it.
+
+00:01:24.330 --> 00:01:28.810
+If you are the business, this is a good reason to make both easy, in one place.
+
+00:01:29.489 --> 00:01:30.510
+Now, the rules.
+
+00:01:30.800 --> 00:01:33.790
+The guidelines describe four forms of subscription trap.
+
+00:01:33.970 --> 00:01:37.670
+Making it impossible to cancel, or making it long and complex.
+
+00:01:38.060 --> 00:01:39.420
+Hiding the way to cancel.
+
+00:01:39.770 --> 00:01:42.670
+Giving instructions that are unclear or confusing.
+
+00:01:42.980 --> 00:01:50.920
+And one that many businesses miss: forcing people to give payment details, or permission for automatic payments, just to get a free subscription.
+
+00:01:51.360 --> 00:01:54.620
+If your free plan asks for a card first, look at that today.
+
+00:01:55.489 --> 00:01:57.670
+A close relative is called SaaS billing.
+
+00:01:57.920 --> 00:01:59.750
+It is dark pattern number twelve.
+
+00:02:00.100 --> 00:02:03.960
+A free trial turns into a paid plan, and the user gets no notice.
+
+00:02:04.370 --> 00:02:07.200
+A plan renews every month, and nobody says so.
+
+00:02:07.410 --> 00:02:10.060
+Or people are charged for features they do not use.
+
+00:02:10.440 --> 00:02:11.600
+The fix is simple.
+
+00:02:11.870 --> 00:02:13.650
+Tell people before the money moves.
+
+00:02:13.900 --> 00:02:16.361
+Say the date, the amount, and how to stop it.
+
+00:02:17.499 --> 00:02:19.710
+And here is one that is easy to overlook.
+
+00:02:19.930 --> 00:02:20.850
+It is not new.
+
+00:02:21.230 --> 00:02:29.420
+Since twenty twenty, the e-commerce rules have asked businesses that sell their own goods or services to show the procedure to cancel regular payments.
+
+00:02:29.830 --> 00:02:34.430
+It must be clear, and easy to find, along with your payment methods and any fees.
+
+00:02:34.720 --> 00:02:36.090
+So look at your own site.
+
+00:02:36.350 --> 00:02:39.150
+Is there a page that says how to stop a regular payment?
+
+00:02:39.490 --> 00:02:41.571
+If not, that is a good first job.
+
+00:02:42.505 --> 00:02:44.360
+What does a fair way to leave look like?
+
+00:02:44.640 --> 00:02:48.210
+A cancel button, in the same place where people manage their plan.
+
+00:02:48.580 --> 00:02:50.800
+One question at most, and they can skip it.
+
+00:02:51.170 --> 00:02:54.310
+A clear end date, and what happens to the money they have paid.
+
+00:02:54.650 --> 00:02:56.470
+And a message that says it is done.
+
+00:02:56.840 --> 00:02:58.700
+You can still make an offer to stay.
+
+00:02:58.860 --> 00:03:01.460
+Make it once, and make no as easy as yes.
+
+00:03:02.502 --> 00:03:03.520
+Here is your test.
+
+00:03:03.740 --> 00:03:06.580
+Join your own plan, as a new customer, and time it.
+
+00:03:06.950 --> 00:03:08.790
+Then leave, and time that too.
+
+00:03:09.150 --> 00:03:13.810
+Write down every extra step: each page, each question, each phone call.
+
+00:03:14.160 --> 00:03:17.457
+If leaving takes much longer than joining, you know what to fix.
+
+00:03:18.479 --> 00:03:23.140
+To check your own website, start with the free scan at DarkPatternsIndia.com.
+
+00:03:23.550 --> 00:03:28.960
+It reads up to five public pages, and up to four policy pages, and needs no sign-up.
+
+00:03:29.460 --> 00:03:32.270
+The page for this episode is linked in the description.
+
+00:03:32.700 --> 00:03:41.457
+If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+00:03:42.492 --> 00:03:45.050
+One thing to remember about the yearly certificate.
+
+00:03:45.350 --> 00:03:46.920
+It is your own declaration.
+
+00:03:47.140 --> 00:03:49.630
+Your business makes it, and your business signs it.
+
+00:03:50.090 --> 00:03:53.180
+Nobody else can issue it for you, and that includes us.
+
+00:03:53.530 --> 00:03:59.840
+What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign.
+
+00:04:00.100 --> 00:04:06.750
+Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs.
+
+00:04:07.120 --> 00:04:11.970
+We are not a government website, and we do not issue government or compliance certificates.
+
+00:04:12.430 --> 00:04:19.370
+This episode is general information, not legal advice, so read the official rules, linked in the description.
+
+00:04:19.880 --> 00:04:20.926
+Thank you for listening.
+

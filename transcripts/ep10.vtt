@@ -1,0 +1,194 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.440
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com.
+
+00:00:07.900 --> 00:00:10.840
+This is episode ten: Pre-ticked checkbox.
+
+00:00:11.130 --> 00:00:14.590
+What we found at thirty-eight Indian online store checkouts.
+
+00:00:15.000 --> 00:00:19.935
+This episode is read by a computer-generated voice, from a script written by our team.
+
+00:00:20.998 --> 00:00:24.300
+At many checkouts, there is a small box near the email field.
+
+00:00:24.630 --> 00:00:28.090
+It says something like: email me with news and offers.
+
+00:00:28.300 --> 00:00:29.860
+Most people never notice it.
+
+00:00:30.260 --> 00:00:32.340
+But there is a simple question to ask.
+
+00:00:32.720 --> 00:00:36.360
+Did the customer tick that box, or was it already ticked for them?
+
+00:00:36.720 --> 00:00:39.392
+In December twenty twenty-six, we went and looked.
+
+00:00:40.490 --> 00:00:43.960
+We took sixty Indian stores that sell directly to consumers.
+
+00:00:44.380 --> 00:00:49.780
+On the twentieth of December, a script visited each one once, as a guest, the way it looks on a phone.
+
+00:00:50.150 --> 00:00:54.850
+It chose one product and went to checkout, and it stopped before any personal details.
+
+00:00:55.240 --> 00:00:57.970
+We reached a real checkout screen on thirty-eight of them.
+
+00:00:58.310 --> 00:01:03.682
+Software tools that use AI read the screenshots, and then one person looked through all of them.
+
+00:01:04.501 --> 00:01:05.670
+Here is the result.
+
+00:01:05.990 --> 00:01:10.210
+On twenty-six of the thirty-eight checkouts, the marketing box was already ticked.
+
+00:01:10.640 --> 00:01:14.780
+On seven, the box was there, but empty, so the customer could choose.
+
+00:01:15.090 --> 00:01:17.010
+And five had no such box.
+
+00:01:17.260 --> 00:01:21.972
+So on about two out of three checkouts, the choice had been made before the customer arrived.
+
+00:01:22.983 --> 00:01:26.190
+We also looked at which checkout software each store used.
+
+00:01:26.580 --> 00:01:30.710
+On Shopify's own checkout, fourteen of twenty boxes were already ticked.
+
+00:01:31.030 --> 00:01:32.830
+On GoKwik, seven of eight.
+
+00:01:33.250 --> 00:01:36.080
+On the other providers that we saw, five of five.
+
+00:01:36.420 --> 00:01:39.680
+These are small numbers, so please do not read them as a ranking.
+
+00:01:40.000 --> 00:01:42.605
+They only tell us where a store owner should go and look.
+
+00:01:43.487 --> 00:01:44.790
+Now, what this is not.
+
+00:01:45.170 --> 00:01:51.190
+The guidelines name thirteen dark patterns, and a ticked marketing box is not one of the examples they give.
+
+00:01:51.530 --> 00:01:54.100
+So we do not call these stores guilty of anything.
+
+00:01:54.470 --> 00:01:56.400
+We report it as a separate finding.
+
+00:01:56.730 --> 00:02:01.380
+It is different from a paid extra that is already ticked, which we covered in episode seven.
+
+00:02:01.800 --> 00:02:06.739
+And it is different from consent to buy, which cannot be recorded with a pre-ticked box at all.
+
+00:02:07.478 --> 00:02:09.560
+The most useful finding is this one.
+
+00:02:09.970 --> 00:02:14.420
+Of the seven stores with an empty box, six used Shopify's checkout.
+
+00:02:14.710 --> 00:02:18.410
+That is the same software as most of the stores with a ticked box.
+
+00:02:18.640 --> 00:02:20.380
+So the software did not force it.
+
+00:02:20.800 --> 00:02:23.240
+It is a setting, and each store can choose.
+
+00:02:23.640 --> 00:02:26.611
+Many owners may simply not know that the setting is there.
+
+00:02:27.497 --> 00:02:28.450
+How do you change it?
+
+00:02:28.700 --> 00:02:31.580
+On Shopify, open settings, and then checkout.
+
+00:02:31.970 --> 00:02:36.090
+Find the marketing options, and turn off the one that selects the box in advance.
+
+00:02:36.450 --> 00:02:41.340
+On another provider, ask them how to show the box empty, and get the answer in writing.
+
+00:02:41.760 --> 00:02:46.630
+Then place a test order on a phone, signed out, and check that the box starts empty.
+
+00:02:47.080 --> 00:02:49.322
+Keep a dated screenshot for your records.
+
+00:02:50.498 --> 00:02:51.690
+And here are the limits.
+
+00:02:51.980 --> 00:02:56.290
+The stores were not chosen at random, so this is not a figure for all of India.
+
+00:02:56.680 --> 00:03:00.100
+It was one visit to each store, for one product, on one day.
+
+00:03:00.550 --> 00:03:02.370
+The study is an open report.
+
+00:03:02.610 --> 00:03:04.220
+It has not been peer reviewed.
+
+00:03:04.530 --> 00:03:08.540
+And we sell dark pattern audits, so we have an interest, and you should know that.
+
+00:03:08.950 --> 00:03:12.004
+We plan to repeat it with the same stores in late January.
+
+00:03:12.979 --> 00:03:17.640
+To check your own website, start with the free scan at DarkPatternsIndia.com.
+
+00:03:18.050 --> 00:03:23.460
+It reads up to five public pages, and up to four policy pages, and needs no sign-up.
+
+00:03:23.960 --> 00:03:26.770
+The page for this episode is linked in the description.
+
+00:03:27.200 --> 00:03:35.957
+If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+00:03:36.992 --> 00:03:39.550
+One thing to remember about the yearly certificate.
+
+00:03:39.850 --> 00:03:41.410
+It is your own declaration.
+
+00:03:41.640 --> 00:03:44.130
+Your business makes it, and your business signs it.
+
+00:03:44.590 --> 00:03:47.680
+Nobody else can issue it for you, and that includes us.
+
+00:03:48.030 --> 00:03:54.340
+What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign.
+
+00:03:54.600 --> 00:04:01.250
+Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs.
+
+00:04:01.620 --> 00:04:06.470
+We are not a government website, and we do not issue government or compliance certificates.
+
+00:04:06.930 --> 00:04:13.870
+This episode is general information, not legal advice, so read the official rules, linked in the description.
+
+00:04:14.380 --> 00:04:15.423
+Thank you for listening.
+

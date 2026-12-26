@@ -1,0 +1,260 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.540
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com.
+
+00:00:07.990 --> 00:00:10.460
+This is episode one: Dark patterns.
+
+00:00:10.880 --> 00:00:14.140
+Thirteen banned tricks to check, if you take payments online.
+
+00:00:14.620 --> 00:00:19.510
+This episode is read by a computer-generated voice, from a script written by our team.
+
+00:00:20.485 --> 00:00:22.020
+Let us start with a plain meaning.
+
+00:00:22.430 --> 00:00:27.600
+A dark pattern is a design, in a website or an app, that tricks people into something they did not mean to do.
+
+00:00:27.880 --> 00:00:29.720
+They buy an extra they never chose.
+
+00:00:29.980 --> 00:00:31.560
+They pay a fee they did not see.
+
+00:00:31.780 --> 00:00:33.850
+Or they stay in a plan they wanted to leave.
+
+00:00:34.360 --> 00:00:41.290
+In November twenty twenty-three, India's consumer protection authority issued guidelines that name thirteen dark patterns.
+
+00:00:41.750 --> 00:00:46.129
+The guidelines say that no person, including any platform, shall engage in them.
+
+00:00:46.994 --> 00:00:48.150
+Does this apply to you?
+
+00:00:48.430 --> 00:00:50.850
+Taking payments online is the common sign.
+
+00:00:51.220 --> 00:00:58.030
+If customers in India can buy, book or subscribe on your website or your app, the answer is probably yes.
+
+00:00:58.410 --> 00:01:00.470
+But payment is not the legal test.
+
+00:01:00.850 --> 00:01:03.890
+The rules cover goods and services sold online.
+
+00:01:04.100 --> 00:01:08.910
+So a store that takes orders online, and collects cash on delivery, is covered too.
+
+00:01:09.250 --> 00:01:10.620
+It is not only shops.
+
+00:01:10.980 --> 00:01:14.580
+Tickets, hotel rooms, courses and software all count.
+
+00:01:14.930 --> 00:01:19.461
+If your website only collects enquiries, it is less clear, and you should ask a lawyer.
+
+00:01:20.497 --> 00:01:22.810
+Look at one checkout, from a store we made up.
+
+00:01:23.220 --> 00:01:26.280
+A cotton kurta, for eight hundred and ninety-nine rupees.
+
+00:01:26.500 --> 00:01:27.720
+Now count the tricks.
+
+00:01:27.970 --> 00:01:30.490
+One: only two left, with a timer running.
+
+00:01:30.740 --> 00:01:33.140
+If that is not true, it is false urgency.
+
+00:01:33.600 --> 00:01:36.050
+Two: shipping protection, already ticked.
+
+00:01:36.270 --> 00:01:37.630
+The buyer never chose it.
+
+00:01:37.860 --> 00:01:39.300
+That is basket sneaking.
+
+00:01:39.740 --> 00:01:43.320
+Three: a platform fee that was not shown with the first price.
+
+00:01:43.560 --> 00:01:44.890
+That is drip pricing.
+
+00:01:45.170 --> 00:01:49.060
+And four: the button to say no reads, no thanks, I like paying more.
+
+00:01:49.400 --> 00:01:52.970
+That makes the buyer feel foolish, and it is called confirm shaming.
+
+00:01:53.350 --> 00:01:55.225
+Four tricks, on one small screen.
+
+00:01:55.994 --> 00:01:57.730
+The next group is tricks that push.
+
+00:01:58.100 --> 00:02:04.230
+Forced action means making people do something unrelated before they can buy, such as joining a newsletter to buy a shirt.
+
+00:02:04.640 --> 00:02:08.410
+Nagging means asking again and again, for example to download your app.
+
+00:02:08.800 --> 00:02:12.550
+Interface interference is a design that hides one choice behind another.
+
+00:02:12.960 --> 00:02:16.270
+Think of a big, bright yes, and a pale, tiny no.
+
+00:02:16.630 --> 00:02:22.742
+And a trick question uses confusing words, like a double negative, so that people pick the answer they did not want.
+
+00:02:23.488 --> 00:02:25.550
+Then come tricks in payments and plans.
+
+00:02:25.840 --> 00:02:28.970
+A subscription trap makes joining easy, and leaving hard.
+
+00:02:29.300 --> 00:02:31.810
+The way out is long, hidden or confusing.
+
+00:02:32.150 --> 00:02:35.870
+The one called SaaS billing is about software and other plans that renew.
+
+00:02:36.230 --> 00:02:40.050
+A free trial turns into a paid plan, and nobody tells the customer.
+
+00:02:40.440 --> 00:02:43.810
+Bait and switch means offering one thing and serving another.
+
+00:02:44.250 --> 00:02:49.730
+The cheap item turns out to be out of stock at the last step, and a more expensive one appears in its place.
+
+00:02:50.483 --> 00:02:52.650
+The last two hide what something really is.
+
+00:02:52.980 --> 00:02:58.770
+A disguised advertisement is an ad that looks like something else, such as a customer review, or a news article.
+
+00:02:59.300 --> 00:03:01.410
+Rogue malware is the most serious one.
+
+00:03:01.810 --> 00:03:05.840
+A false warning says your computer has a virus, and sells you a fake cleaner.
+
+00:03:06.130 --> 00:03:09.910
+Or a link promises something free, and installs harmful software.
+
+00:03:10.300 --> 00:03:11.400
+That makes thirteen.
+
+00:03:11.710 --> 00:03:14.714
+And the list can grow, because the authority can name more.
+
+00:03:15.495 --> 00:03:17.160
+Now, what is not a dark pattern?
+
+00:03:17.240 --> 00:03:20.370
+Saying only two left is fine, when the stock really is two.
+
+00:03:20.780 --> 00:03:25.420
+A delivery charge that you clearly disclose at the time of purchase is not basket sneaking.
+
+00:03:25.770 --> 00:03:27.880
+Neither is a free sample in the box.
+
+00:03:28.230 --> 00:03:30.970
+And a sale can have a closing time, if it is a real one.
+
+00:03:31.280 --> 00:03:33.360
+So here is a simple way to think about it.
+
+00:03:33.650 --> 00:03:34.440
+Is it true?
+
+00:03:34.650 --> 00:03:35.800
+Is it shown clearly?
+
+00:03:36.100 --> 00:03:37.500
+And did the customer choose it?
+
+00:03:37.810 --> 00:03:40.340
+That is our reading, and the facts of each case matter.
+
+00:03:41.484 --> 00:03:43.150
+Here is something to try today.
+
+00:03:43.450 --> 00:03:45.580
+It takes about ten minutes, on a phone.
+
+00:03:45.960 --> 00:03:49.230
+Open your own store in a private window, like a new customer.
+
+00:03:49.640 --> 00:03:52.650
+Choose one item, and write down the first price you see.
+
+00:03:53.010 --> 00:03:56.460
+Go up to the payment step, and compare the total, line by line.
+
+00:03:56.700 --> 00:03:58.800
+Look for anything that is already ticked.
+
+00:03:59.050 --> 00:04:00.600
+Try to say no to an offer.
+
+00:04:00.830 --> 00:04:03.060
+And if you sell a plan, try to cancel it.
+
+00:04:03.380 --> 00:04:06.190
+Take a dated screenshot of anything you would change.
+
+00:04:06.740 --> 00:04:13.737
+From the first of January, twenty twenty-seven, a check like this becomes a yearly duty, and that is our next episode.
+
+00:04:14.479 --> 00:04:19.140
+To check your own website, start with the free scan at DarkPatternsIndia.com.
+
+00:04:19.550 --> 00:04:24.960
+It reads up to five public pages, and up to four policy pages, and needs no sign-up.
+
+00:04:25.460 --> 00:04:28.270
+The page for this episode is linked in the description.
+
+00:04:28.700 --> 00:04:37.457
+If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+00:04:38.492 --> 00:04:41.050
+One thing to remember about the yearly certificate.
+
+00:04:41.350 --> 00:04:42.910
+It is your own declaration.
+
+00:04:43.140 --> 00:04:45.630
+Your business makes it, and your business signs it.
+
+00:04:46.090 --> 00:04:49.190
+Nobody else can issue it for you, and that includes us.
+
+00:04:49.530 --> 00:04:55.840
+What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign.
+
+00:04:56.100 --> 00:05:02.760
+Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs.
+
+00:05:03.120 --> 00:05:07.970
+We are not a government website, and we do not issue government or compliance certificates.
+
+00:05:08.430 --> 00:05:15.370
+This episode is general information, not legal advice, so read the official rules, linked in the description.
+
+00:05:15.880 --> 00:05:16.926
+Thank you for listening.
+

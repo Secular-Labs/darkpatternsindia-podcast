@@ -1,0 +1,218 @@
+WEBVTT
+
+00:00:00.002 --> 00:00:07.470
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com.
+
+00:00:07.890 --> 00:00:11.050
+This is episode seven: Hidden charges at checkout.
+
+00:00:11.480 --> 00:00:14.360
+Basket sneaking on shopping and travel sites.
+
+00:00:14.780 --> 00:00:19.660
+This episode is read by a computer-generated voice, from a script written by our team.
+
+00:00:20.475 --> 00:00:22.460
+Picture a customer booking a flight.
+
+00:00:22.500 --> 00:00:23.740
+They choose one ticket.
+
+00:00:24.120 --> 00:00:27.320
+At the payment step, the total is higher than they expected.
+
+00:00:27.740 --> 00:00:30.700
+They look again, and there is travel insurance on the bill.
+
+00:00:30.950 --> 00:00:32.010
+They never chose it.
+
+00:00:32.200 --> 00:00:33.260
+It was already ticked.
+
+00:00:33.590 --> 00:00:35.170
+Many people do not look again.
+
+00:00:35.340 --> 00:00:37.550
+They pay, and find out later, or never.
+
+00:00:37.870 --> 00:00:39.746
+That is what this episode is about.
+
+00:00:40.480 --> 00:00:42.240
+The name is basket sneaking.
+
+00:00:42.480 --> 00:00:44.230
+It is dark pattern number two.
+
+00:00:44.500 --> 00:00:51.070
+It means adding extra items at checkout, without the user's consent, so that they pay more than the price of what they chose.
+
+00:00:51.460 --> 00:00:53.850
+The extra can be a product, or a service.
+
+00:00:54.130 --> 00:00:56.040
+It can also be a payment to charity.
+
+00:00:56.380 --> 00:00:58.230
+A good cause does not change it.
+
+00:00:58.500 --> 00:01:02.014
+If the customer did not choose the donation, it still counts.
+
+00:01:02.979 --> 00:01:05.010
+The guidelines give three examples.
+
+00:01:05.330 --> 00:01:09.510
+In the first, a paid extra goes into the cart through a box that is already ticked.
+
+00:01:09.920 --> 00:01:15.200
+In the second, someone buys a single salon service, and a subscription is added at checkout.
+
+00:01:15.650 --> 00:01:19.870
+In the third, travel insurance is added while someone buys a flight ticket.
+
+00:01:20.240 --> 00:01:22.700
+Notice that none of these is hidden completely.
+
+00:01:23.010 --> 00:01:24.790
+The line is there on the screen.
+
+00:01:25.080 --> 00:01:27.336
+What is missing is the customer's choice.
+
+00:01:27.984 --> 00:01:29.850
+Some things are not basket sneaking.
+
+00:01:30.240 --> 00:01:33.550
+Free samples are fine, and so are free extra services.
+
+00:01:33.880 --> 00:01:40.730
+So are necessary fees that you disclose at the time of purchase, such as delivery charges, gift wrapping, or government taxes.
+
+00:01:41.090 --> 00:01:41.900
+But be careful.
+
+00:01:42.300 --> 00:01:46.440
+A fee that appears late can still be a different dark pattern, called drip pricing.
+
+00:01:46.750 --> 00:01:48.110
+That was episode five.
+
+00:01:48.450 --> 00:01:52.589
+The short version: do not add what they did not choose, and do not hide what they must pay.
+
+00:01:53.492 --> 00:01:56.460
+There is also a rule that is older than the guidelines.
+
+00:01:56.870 --> 00:02:02.860
+Since twenty twenty, the e-commerce rules have said that consent to buy needs a clear action by the customer.
+
+00:02:03.210 --> 00:02:05.100
+You cannot record it automatically.
+
+00:02:05.520 --> 00:02:08.270
+The rule names pre-ticked boxes as an example.
+
+00:02:08.580 --> 00:02:14.788
+So a paid extra that is already ticked is a problem in two places: in the guidelines, and in the rules.
+
+00:02:15.501 --> 00:02:17.220
+Most owners do not plan this.
+
+00:02:17.300 --> 00:02:18.210
+It creeps in.
+
+00:02:18.560 --> 00:02:21.810
+An add-on app for your store has a setting, and the setting was on.
+
+00:02:22.220 --> 00:02:25.520
+An insurance partner supplies a box, and it comes ticked.
+
+00:02:25.920 --> 00:02:30.990
+Or a donation, a tip, gift wrap, or priority delivery is selected to start with.
+
+00:02:31.460 --> 00:02:34.490
+Someone may have switched it on years ago, and left the company.
+
+00:02:34.860 --> 00:02:36.899
+But the customer sees it as your shop.
+
+00:02:37.993 --> 00:02:39.590
+The fix is usually small.
+
+00:02:39.810 --> 00:02:41.890
+Leave every paid extra unticked.
+
+00:02:42.190 --> 00:02:44.570
+Show its price, right next to the box.
+
+00:02:44.840 --> 00:02:47.190
+Make saying no as easy as saying yes.
+
+00:02:47.500 --> 00:02:52.320
+And if the box comes from a partner, ask them in writing for a version that starts empty.
+
+00:02:52.770 --> 00:02:54.460
+You can still offer the extra.
+
+00:02:54.720 --> 00:02:57.659
+People who want it will tick it, and they will not feel cheated.
+
+00:02:58.476 --> 00:02:59.900
+Check your own cart today.
+
+00:03:00.270 --> 00:03:01.930
+Add one item, on a phone.
+
+00:03:02.220 --> 00:03:04.850
+Go to the payment step without touching any box.
+
+00:03:05.150 --> 00:03:06.970
+Then count the lines on the bill.
+
+00:03:07.290 --> 00:03:10.980
+You should see one item, plus the fees and tax that you disclosed.
+
+00:03:11.270 --> 00:03:14.638
+If there is anything else, find out who added it, and switch it off.
+
+00:03:15.479 --> 00:03:20.140
+To check your own website, start with the free scan at DarkPatternsIndia.com.
+
+00:03:20.550 --> 00:03:25.960
+It reads up to five public pages, and up to four policy pages, and needs no sign-up.
+
+00:03:26.460 --> 00:03:29.270
+The page for this episode is linked in the description.
+
+00:03:29.700 --> 00:03:38.457
+If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+00:03:39.492 --> 00:03:42.050
+One thing to remember about the yearly certificate.
+
+00:03:42.350 --> 00:03:43.920
+It is your own declaration.
+
+00:03:44.140 --> 00:03:46.630
+Your business makes it, and your business signs it.
+
+00:03:47.090 --> 00:03:50.190
+Nobody else can issue it for you, and that includes us.
+
+00:03:50.530 --> 00:03:56.840
+What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign.
+
+00:03:57.100 --> 00:04:03.760
+Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs.
+
+00:04:04.120 --> 00:04:08.970
+We are not a government website, and we do not issue government or compliance certificates.
+
+00:04:09.430 --> 00:04:16.370
+This episode is general information, not legal advice, so read the official rules, linked in the description.
+
+00:04:16.880 --> 00:04:17.923
+Thank you for listening.
+
