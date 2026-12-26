@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0"><channel>
-<title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/</link><atom:link href="https://secular-labs.github.io/darkpatternsindia-podcast/feed-spotify.xml" rel="self" type="application/rss+xml"/><language>en-in</language>
+<title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/podcast</link><atom:link href="https://secular-labs.github.io/darkpatternsindia-podcast/feed-spotify.xml" rel="self" type="application/rss+xml"/><language>en-in</language>
 <description>Eleven short episodes for anyone who sells online in India. What dark patterns are, what the E-Commerce Rules change on 1 January 2027, and how to check your own website or app: fees, discounts, countdown timers, autopay, hidden extras and complaints. Plain language, real rule numbers, and one thing to test in every episode. More at https://darkpatternsindia.com/podcast
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>Eleven short episodes for anyone who sells online in India. What dark patterns are, what the E-Commerce Rules change on 1 January 2027, and how to check your own website or app: fees, discounts, countdown timers, autopay, hidden extras and complaints. Plain language, real rule numbers, and one thing to test in every episode. More at https://darkpatternsindia.com/podcast
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary><itunes:author>DarkPatternsIndia.com</itunes:author>
 <itunes:owner><itunes:name>DarkPatternsIndia.com (Secular Labs)</itunes:name><itunes:email>info@secularlabs.co</itunes:email></itunes:owner>
-<copyright>© 2026 DJAX Technologies Private Limited</copyright><itunes:image href="https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg"/><image><url>https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg</url><title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/</link></image>
+<copyright>© 2026 DJAX Technologies Private Limited</copyright><itunes:image href="https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg"/><image><url>https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg</url><title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/podcast</link></image>
 <itunes:category text="Business"/><itunes:category text="Education"><itunes:category text="How To"/></itunes:category><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:keywords>dark patterns, dark patterns India, e-commerce rules, self audit, consumer protection, online stores, India</itunes:keywords>
 <item><title>Dark Patterns: 13 Banned Tricks to Check If You Take Payments Online</title><description>What dark patterns are, whether India&#x27;s rules reach your website or app, and all 13 patterns named in the 2023 Guidelines, each with a short example.
 
@@ -18,6 +18,7 @@ Questions answered in this episode:
 - Which websites and apps do the dark pattern guidelines apply to?
 - What is an example of a dark pattern?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e01
 Read more: https://darkpatternsindia.com/dark-patterns
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -41,6 +42,7 @@ Questions answered in this episode:
 - Which websites and apps do the dark pattern guidelines apply to?
 - What is an example of a dark pattern?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e01
 Read more: https://darkpatternsindia.com/dark-patterns
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -57,7 +59,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep01.m4a" length="1314357" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e01-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:48:00 +0000</pubDate><itunes:duration>317</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns</link></item><item><title>E-Commerce Rules 2026: What Websites and Apps That Sell Online Must Change</title><description>What India&#x27;s amended E-Commerce Rules ask of websites and apps from 1 January 2027: the yearly self-audit, the 30-day price rule, complaints, business details, the consumer helpline and marketplace duties.
+<pubDate>Sat, 26 Dec 2026 05:48:00 +0000</pubDate><itunes:duration>317</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e01</link></item><item><title>E-Commerce Rules 2026: What Websites and Apps That Sell Online Must Change</title><description>What India&#x27;s amended E-Commerce Rules ask of websites and apps from 1 January 2027: the yearly self-audit, the 30-day price rule, complaints, business details, the consumer helpline and marketplace duties.
 
 Questions answered in this episode:
 - What are the E-Commerce Rules 2026 in India?
@@ -66,6 +68,7 @@ Questions answered in this episode:
 - Is a dark pattern self-audit required every year?
 - What must a website show about complaints?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e02
 Read more: https://darkpatternsindia.com/india-rules/january-2027
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -90,6 +93,7 @@ Questions answered in this episode:
 - Is a dark pattern self-audit required every year?
 - What must a website show about complaints?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e02
 Read more: https://darkpatternsindia.com/india-rules/january-2027
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -107,7 +111,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep02.m4a" length="1051242" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e02-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:49:00 +0000</pubDate><itunes:duration>254</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/january-2027</link></item><item><title>Dark Patterns Self-Audit: the Yearly Check for Websites and Apps That Sell</title><description>What rule 4(15) asks for, what it leaves open, and four steps to do your own dark pattern self-audit, record it, sign it and display it.
+<pubDate>Sat, 26 Dec 2026 05:49:00 +0000</pubDate><itunes:duration>254</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e02</link></item><item><title>Dark Patterns Self-Audit: the Yearly Check for Websites and Apps That Sell</title><description>What rule 4(15) asks for, what it leaves open, and four steps to do your own dark pattern self-audit, record it, sign it and display it.
 
 Questions answered in this episode:
 - What is a dark pattern self-audit?
@@ -116,6 +120,7 @@ Questions answered in this episode:
 - What should a self-audit certificate say?
 - Where should the certificate be displayed?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e03
 Read more: https://darkpatternsindia.com/india-rules/self-audit-certificate
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -141,6 +146,7 @@ Questions answered in this episode:
 - What should a self-audit certificate say?
 - Where should the certificate be displayed?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e03
 Read more: https://darkpatternsindia.com/india-rules/self-audit-certificate
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -159,7 +165,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep03.m4a" length="1064601" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e03-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:50:00 +0000</pubDate><itunes:duration>257</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/self-audit-certificate</link></item><item><title>How to Cancel Autopay: What Subscription Websites and Apps Must Make Easy</title><description>How a customer cancels autopay in Google Pay, why that may not end the subscription, and what India&#x27;s rules say about subscription traps, free trials and showing how to cancel.
+<pubDate>Sat, 26 Dec 2026 05:50:00 +0000</pubDate><itunes:duration>257</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e03</link></item><item><title>How to Cancel Autopay: What Subscription Websites and Apps Must Make Easy</title><description>How a customer cancels autopay in Google Pay, why that may not end the subscription, and what India&#x27;s rules say about subscription traps, free trials and showing how to cancel.
 
 Questions answered in this episode:
 - How do I cancel autopay in Google Pay?
@@ -168,6 +174,7 @@ Questions answered in this episode:
 - Can a free trial ask for card details?
 - Must a website show how to cancel a regular payment?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e04
 Read more: https://darkpatternsindia.com/dark-patterns/subscription-trap
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -193,6 +200,7 @@ Questions answered in this episode:
 - Can a free trial ask for card details?
 - Must a website show how to cancel a regular payment?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e04
 Read more: https://darkpatternsindia.com/dark-patterns/subscription-trap
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -211,7 +219,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep04.m4a" length="1078947" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e04-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:51:00 +0000</pubDate><itunes:duration>261</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/subscription-trap</link></item><item><title>Platform Fee and Convenience Fee: How Shopping and Booking Sites Show Them</title><description>What India&#x27;s rules say about showing platform, convenience and handling fees: drip pricing, one total price with a breakup, and bundled marketplace fees.
+<pubDate>Sat, 26 Dec 2026 05:51:00 +0000</pubDate><itunes:duration>261</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e04</link></item><item><title>Platform Fee and Convenience Fee: How Shopping and Booking Sites Show Them</title><description>What India&#x27;s rules say about showing platform, convenience and handling fees: drip pricing, one total price with a breakup, and bundled marketplace fees.
 
 Questions answered in this episode:
 - Is a platform fee legal in India?
@@ -220,6 +228,7 @@ Questions answered in this episode:
 - Must a website show the total price?
 - Can a marketplace charge bundled fees?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e05
 Read more: https://darkpatternsindia.com/dark-patterns/drip-pricing
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -245,6 +254,7 @@ Questions answered in this episode:
 - Must a website show the total price?
 - Can a marketplace charge bundled fees?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e05
 Read more: https://darkpatternsindia.com/dark-patterns/drip-pricing
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -263,7 +273,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep05.m4a" length="1092224" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e05-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:52:00 +0000</pubDate><itunes:duration>264</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/drip-pricing</link></item><item><title>Grievance Officer: What Every Website or App That Sells Online Must Show</title><description>Who a grievance officer is, what your website must show, the 48-hour and one-month limits, the new copy of the complaint, and how the National Consumer Helpline fits in.
+<pubDate>Sat, 26 Dec 2026 05:52:00 +0000</pubDate><itunes:duration>264</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e05</link></item><item><title>Grievance Officer: What Every Website or App That Sells Online Must Show</title><description>Who a grievance officer is, what your website must show, the 48-hour and one-month limits, the new copy of the complaint, and how the National Consumer Helpline fits in.
 
 Questions answered in this episode:
 - What is a grievance officer?
@@ -272,6 +282,7 @@ Questions answered in this episode:
 - What is the 1915 helpline?
 - How does a company join the National Consumer Helpline?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e06
 Read more: https://darkpatternsindia.com/india-rules/january-2027
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -297,6 +308,7 @@ Questions answered in this episode:
 - What is the 1915 helpline?
 - How does a company join the National Consumer Helpline?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e06
 Read more: https://darkpatternsindia.com/india-rules/january-2027
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -315,7 +327,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep06.m4a" length="1107848" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e06-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:53:00 +0000</pubDate><itunes:duration>268</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/january-2027</link></item><item><title>Hidden Charges at Checkout: Basket Sneaking on Shopping and Travel Sites</title><description>What basket sneaking means under India&#x27;s 2023 Guidelines, their own examples, what is not basket sneaking, the older rule on pre-ticked consent, and how to check your cart.
+<pubDate>Sat, 26 Dec 2026 05:53:00 +0000</pubDate><itunes:duration>268</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e06</link></item><item><title>Hidden Charges at Checkout: Basket Sneaking on Shopping and Travel Sites</title><description>What basket sneaking means under India&#x27;s 2023 Guidelines, their own examples, what is not basket sneaking, the older rule on pre-ticked consent, and how to check your cart.
 
 Questions answered in this episode:
 - What is basket sneaking?
@@ -324,6 +336,7 @@ Questions answered in this episode:
 - Can a website add a donation to my cart?
 - Is a delivery fee basket sneaking?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e07
 Read more: https://darkpatternsindia.com/dark-patterns/basket-sneaking
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -349,6 +362,7 @@ Questions answered in this episode:
 - Can a website add a donation to my cart?
 - Is a delivery fee basket sneaking?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e07
 Read more: https://darkpatternsindia.com/dark-patterns/basket-sneaking
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -367,7 +381,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep07.m4a" length="1067132" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e07-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:54:00 +0000</pubDate><itunes:duration>258</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/basket-sneaking</link></item><item><title>Lowest Price in 30 Days: India&#x27;s New Discount Rule for Online Stores</title><description>Rule 4(13) from 1 January 2027: what the prior price is, why it is not the MRP, worked examples, the records you need, and the cases the rule leaves open.
+<pubDate>Sat, 26 Dec 2026 05:54:00 +0000</pubDate><itunes:duration>258</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e07</link></item><item><title>Lowest Price in 30 Days: India&#x27;s New Discount Rule for Online Stores</title><description>Rule 4(13) from 1 January 2027: what the prior price is, why it is not the MRP, worked examples, the records you need, and the cases the rule leaves open.
 
 Questions answered in this episode:
 - What is the 30-day price rule in India?
@@ -376,6 +390,7 @@ Questions answered in this episode:
 - What price record does an online store need?
 - Does the rule apply to services too?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e08
 Read more: https://darkpatternsindia.com/india-rules/prior-price-30-days
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -401,6 +416,7 @@ Questions answered in this episode:
 - What price record does an online store need?
 - Does the rule apply to services too?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e08
 Read more: https://darkpatternsindia.com/india-rules/prior-price-30-days
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -419,7 +435,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep08.m4a" length="1087971" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e08-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:55:00 +0000</pubDate><itunes:duration>263</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/prior-price-30-days</link></item><item><title>Fake Countdown Timers: What Online Stores and Ticket Sites Must Avoid</title><description>What false urgency means under India&#x27;s 2023 Guidelines, when urgency is fine, four questions to ask about every timer and stock message, and how to test your own site.
+<pubDate>Sat, 26 Dec 2026 05:55:00 +0000</pubDate><itunes:duration>263</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e08</link></item><item><title>Fake Countdown Timers: What Online Stores and Ticket Sites Must Avoid</title><description>What false urgency means under India&#x27;s 2023 Guidelines, when urgency is fine, four questions to ask about every timer and stock message, and how to test your own site.
 
 Questions answered in this episode:
 - Are fake countdown timers allowed in India?
@@ -428,6 +444,7 @@ Questions answered in this episode:
 - When is a countdown timer fine?
 - Why does my store&#x27;s timer start again?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e09
 Read more: https://darkpatternsindia.com/dark-patterns/false-urgency
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -453,6 +470,7 @@ Questions answered in this episode:
 - When is a countdown timer fine?
 - Why does my store&#x27;s timer start again?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e09
 Read more: https://darkpatternsindia.com/dark-patterns/false-urgency
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -471,7 +489,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep09.m4a" length="1045500" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e09-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:56:00 +0000</pubDate><itunes:duration>252</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/false-urgency</link></item><item><title>Pre-Ticked Checkbox: What We Found at 38 Indian Online Store Checkouts</title><description>Our December 2026 study: on 26 of 38 Indian store checkouts, the marketing consent box was already ticked. What we did, what it means, what it does not mean, and how to fix it.
+<pubDate>Sat, 26 Dec 2026 05:56:00 +0000</pubDate><itunes:duration>252</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e09</link></item><item><title>Pre-Ticked Checkbox: What We Found at 38 Indian Online Store Checkouts</title><description>Our December 2026 study: on 26 of 38 Indian store checkouts, the marketing consent box was already ticked. What we did, what it means, what it does not mean, and how to fix it.
 
 Questions answered in this episode:
 - Is a pre-ticked checkbox allowed in India?
@@ -480,6 +498,7 @@ Questions answered in this episode:
 - How do I untick the marketing box in Shopify checkout?
 - How was the study done?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e10
 Read more: https://darkpatternsindia.com/checkout-box-study
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -504,6 +523,7 @@ Questions answered in this episode:
 - How do I untick the marketing box in Shopify checkout?
 - How was the study done?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e10
 Read more: https://darkpatternsindia.com/checkout-box-study
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -521,7 +541,7 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep10.m4a" length="1056104" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e10-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:57:00 +0000</pubDate><itunes:duration>255</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/checkout-box-study</link></item><item><title>Dark Patterns Audit: What DarkPatternsIndia.com Does, and How to Get Help</title><description>The closing episode, in detail: who is behind DarkPatternsIndia.com, what is free, what each check tests, what the report shows, how an audit works, how we help you prepare your own certificate, and what we will not do.
+<pubDate>Sat, 26 Dec 2026 05:57:00 +0000</pubDate><itunes:duration>255</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e10</link></item><item><title>Dark Patterns Audit: What DarkPatternsIndia.com Does, and How to Get Help</title><description>The closing episode, in detail: who is behind DarkPatternsIndia.com, what is free, what each check tests, what the report shows, how an audit works, how we help you prepare your own certificate, and what we will not do.
 
 Questions answered in this episode:
 - What is a dark patterns audit?
@@ -530,6 +550,7 @@ Questions answered in this episode:
 - What does the free scan check?
 - Who signs the self-audit certificate?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e11
 Read more: https://darkpatternsindia.com/solutions
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -554,6 +575,7 @@ Questions answered in this episode:
 - What does the free scan check?
 - Who signs the self-audit certificate?
 
+This episode&#x27;s page: https://darkpatternsindia.com/podcast/s1e11
 Read more: https://darkpatternsindia.com/solutions
 Free scan of your website: https://darkpatternsindia.com/scan
 All episodes: https://darkpatternsindia.com/podcast
@@ -571,5 +593,5 @@ Key points, slide by slide:
 
 Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep11.m4a" length="1589297" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e11-spotify</guid>
-<pubDate>Sat, 26 Dec 2026 05:58:00 +0000</pubDate><itunes:duration>384</itunes:duration><itunes:episode>11</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/solutions</link></item>
+<pubDate>Sat, 26 Dec 2026 05:58:00 +0000</pubDate><itunes:duration>384</itunes:duration><itunes:episode>11</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/podcast/s1e11</link></item>
 </channel></rss>
