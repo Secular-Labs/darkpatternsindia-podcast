@@ -1,0 +1,58 @@
+How to Cancel Autopay: What Subscription Websites and Apps Must Make Easy
+Dark Patterns in India: for websites and apps that sell online, episode 4 of 11
+
+How to Cancel Autopay: What Subscription Websites and Apps Must Make Easy
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode four: How to cancel autopay. What subscription websites and apps must make easy. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+Why so many people search for this
+
+In India, people search for how to cancel autopay about three times as much as they search for dark patterns. Think about what that means. Joining a plan takes one tap. Leaving it takes a search. If your customers have to ask the internet how to leave you, something in the design is not working. We will help the customer first, and then look at your side.
+
+
+For the customer: Google Pay, step by step
+
+Here is how it works in one popular app, Google Pay, from Google's own help page. Open the app, and tap your profile picture. Choose autopay, and then the live tab. Tap the payment you want to stop. Choose cancel autopay. You can also pause it. Enter your UPI pin, and then check the status. Google says a loan payment cannot be cancelled this way. For that, you must go to the lender. Other payment apps have their own steps.
+
+
+Autopay and the plan are two things
+
+One warning for customers. Autopay and the subscription are two different things. Autopay is the permission to take money. The subscription is your agreement with the business. Stopping the payment may not end the plan. So cancel with the business as well, and keep the message that confirms it. If you are the business, this is a good reason to make both easy, in one place.
+
+
+What counts as a subscription trap
+
+Now, the rules. The guidelines describe four forms of subscription trap. Making it impossible to cancel, or making it long and complex. Hiding the way to cancel. Giving instructions that are unclear or confusing. And one that many businesses miss: forcing people to give payment details, or permission for automatic payments, just to get a free subscription. If your free plan asks for a card first, look at that today.
+
+
+Free trials and quiet renewals
+
+A close relative is called SaaS billing. It is dark pattern number twelve. A free trial turns into a paid plan, and the user gets no notice. A plan renews every month, and nobody says so. Or people are charged for features they do not use. The fix is simple. Tell people before the money moves. Say the date, the amount, and how to stop it.
+
+
+Already in the rules since 2020
+
+And here is one that is easy to overlook. It is not new. Since twenty twenty, the e-commerce rules have asked businesses that sell their own goods or services to show the procedure to cancel regular payments. It must be clear, and easy to find, along with your payment methods and any fees. So look at your own site. Is there a page that says how to stop a regular payment? If not, that is a good first job.
+
+
+A fair way to leave
+
+What does a fair way to leave look like? A cancel button, in the same place where people manage their plan. One question at most, and they can skip it. A clear end date, and what happens to the money they have paid. And a message that says it is done. You can still make an offer to stay. Make it once, and make no as easy as yes.
+
+
+Test it yourself
+
+Here is your test. Join your own plan, as a new customer, and time it. Then leave, and time that too. Write down every extra step: each page, each question, each phone call. If leaving takes much longer than joining, you know what to fix.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

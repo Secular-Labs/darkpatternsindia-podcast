@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0"><channel>
+<title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/</link><atom:link href="https://secular-labs.github.io/darkpatternsindia-podcast/feed-audio.xml" rel="self" type="application/rss+xml"/><language>en-in</language>
+<description>An open series on dark patterns and India&#x27;s E-Commerce Rules: definitions from the 2023 Guidelines, the 2026 amendment, and our own open study of 60 Indian stores. Eleven episodes with chapters and plain-text transcripts. More at https://darkpatternsindia.com/podcast
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>An open series on dark patterns and India&#x27;s E-Commerce Rules: definitions from the 2023 Guidelines, the 2026 amendment, and our own open study of 60 Indian stores. Eleven episodes with chapters and plain-text transcripts. More at https://darkpatternsindia.com/podcast
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary><itunes:author>DarkPatternsIndia.com</itunes:author>
+<itunes:owner><itunes:name>DarkPatternsIndia.com (Secular Labs)</itunes:name><itunes:email>info@secularlabs.co</itunes:email></itunes:owner>
+<copyright>© 2026 DJAX Technologies Private Limited</copyright><itunes:image href="https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg"/><image><url>https://secular-labs.github.io/darkpatternsindia-podcast/cover.jpg</url><title>Dark Patterns in India: for websites and apps that sell online</title><link>https://darkpatternsindia.com/</link></image>
+<itunes:category text="Business"/><itunes:category text="Education"><itunes:category text="How To"/></itunes:category><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:keywords>dark patterns, dark patterns India, e-commerce rules, self audit, consumer protection, online stores, India</itunes:keywords>
+<item><title>Dark Patterns: 13 Banned Tricks to Check If You Take Payments Online</title><description>The 13 dark patterns named in India&#x27;s 2023 Guidelines, one by one, with an example of each, and why they matter to any website or app that takes payments.
+
+Topics: What a dark pattern is; Who the rules cover, including cash on delivery; Four tricks in one checkout; The other nine patterns, in three groups; What is not a dark pattern; A ten-minute test of your own store.
+
+Keywords: dark patterns, dark patterns in India, 13 dark patterns, dark patterns examples, dark patterns guidelines 2023, deceptive design, CCPA India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns
+- The 2023 Guidelines, in plain words: https://darkpatternsindia.com/india-rules/dark-patterns-guidelines-2023
+- Who is covered: https://darkpatternsindia.com/india-rules/who-is-covered
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- What is a dark pattern?: A design that tricks people into something they did not mean to do. Buying an extra. Paying a fee they did not see. Staying in a plan they wanted to leave. India&#x27;s 2023 Guidelines name 13 of them and say no person, including any platform, shall engage in them.
+- Does this apply to you?: Probably yes: Customers in India can buy, book or subscribe on your website or app. Also yes: They order online and pay cash on delivery. Goods or services: Both: products, tickets, rooms, courses, software. Not clear: Your website only collects enquiries. Ask a lawyer. Our reading of rule 2, Consumer Protection (E-Commerce) Rules, 2020, and clause 3 of the 2023 Guidelines.
+- One checkout, four tricks: Cotton kurta ₹899. Only 2 left! 09:59 1. ☑ Shipping protection ₹49 2. Platform fee ₹25 3. No thanks, I like paying more 4. 1 False urgency The stock or the timer is not true. 2 Basket sneaking An extra was ticked for the buyer. 3 Drip pricing The fee was not shown at the start. 4 Confirm shaming Saying no is made to feel foolish.. A made-up store, for illustration. Whether each is a dark pattern depends on the facts.
+- Tricks that push: Forced action: You must join a newsletter to buy a shirt. Nagging: “Download our app”, again and again. Interface interference: A big Yes, and a pale, tiny No. Trick question: Confusing words, so people pick the wrong answer. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Tricks in payments and plans: Subscription trap: Joining takes one tap. Leaving is long, hidden or confusing. SaaS billing: A free trial turns paid, and nobody tells the customer. Bait and switch: The cheap item is “out of stock”, so here is a dearer one. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Tricks that hide what something is: Disguised advertisement: A paid post that looks like a customer review or a news article. Rogue malware: A false virus warning that sells a fake cleaner, or a link that installs harmful software. That makes 13. The authority can name more. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>The 13 dark patterns named in India&#x27;s 2023 Guidelines, one by one, with an example of each, and why they matter to any website or app that takes payments.
+
+Topics: What a dark pattern is; Who the rules cover, including cash on delivery; Four tricks in one checkout; The other nine patterns, in three groups; What is not a dark pattern; A ten-minute test of your own store.
+
+Keywords: dark patterns, dark patterns in India, 13 dark patterns, dark patterns examples, dark patterns guidelines 2023, deceptive design, CCPA India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns
+- The 2023 Guidelines, in plain words: https://darkpatternsindia.com/india-rules/dark-patterns-guidelines-2023
+- Who is covered: https://darkpatternsindia.com/india-rules/who-is-covered
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- What is a dark pattern?: A design that tricks people into something they did not mean to do. Buying an extra. Paying a fee they did not see. Staying in a plan they wanted to leave. India&#x27;s 2023 Guidelines name 13 of them and say no person, including any platform, shall engage in them.
+- Does this apply to you?: Probably yes: Customers in India can buy, book or subscribe on your website or app. Also yes: They order online and pay cash on delivery. Goods or services: Both: products, tickets, rooms, courses, software. Not clear: Your website only collects enquiries. Ask a lawyer. Our reading of rule 2, Consumer Protection (E-Commerce) Rules, 2020, and clause 3 of the 2023 Guidelines.
+- One checkout, four tricks: Cotton kurta ₹899. Only 2 left! 09:59 1. ☑ Shipping protection ₹49 2. Platform fee ₹25 3. No thanks, I like paying more 4. 1 False urgency The stock or the timer is not true. 2 Basket sneaking An extra was ticked for the buyer. 3 Drip pricing The fee was not shown at the start. 4 Confirm shaming Saying no is made to feel foolish.. A made-up store, for illustration. Whether each is a dark pattern depends on the facts.
+- Tricks that push: Forced action: You must join a newsletter to buy a shirt. Nagging: “Download our app”, again and again. Interface interference: A big Yes, and a pale, tiny No. Trick question: Confusing words, so people pick the wrong answer. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Tricks in payments and plans: Subscription trap: Joining takes one tap. Leaving is long, hidden or confusing. SaaS billing: A free trial turns paid, and nobody tells the customer. Bait and switch: The cheap item is “out of stock”, so here is a dearer one. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Tricks that hide what something is: Disguised advertisement: A paid post that looks like a customer review or a news article. Rogue malware: A false virus warning that sells a fake cleaner, or a link that installs harmful software. That makes 13. The authority can name more. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep01.m4a" length="1314357" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e01-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:48:00 +0000</pubDate><itunes:duration>317</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep01.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep01.txt" type="text/plain" language="en"/></item><item><title>E-Commerce Rules 2026: What Websites and Apps That Sell Online Must Change</title><description>What India&#x27;s amended E-Commerce Rules ask of websites and apps from 1 January 2027, and a plan for your first week.
+
+Topics: One date: 1 January 2027; The yearly self-audit and certificate; Discounts and the 30-day price; Complaints and business details; Sponsored labels, search and invoices; Extra duties for marketplaces; Five things for your first week.
+
+Keywords: e-commerce rules 2026, consumer protection e-commerce rules, e-commerce amendment rules, 1 January 2027, online store rules India, marketplace rules India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/january-2027
+- Not ready yet? Where to start: https://darkpatternsindia.com/india-rules/not-ready-yet
+- India&#x27;s rules for selling online: https://darkpatternsindia.com/india-rules
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- One date: 1 January 2027: India has amended its E-Commerce Rules. The changes start on 1 January 2027. Published in the Gazette on 9 September 2026. They amend the 2020 rules, which stay in force. We found no exemption for small businesses in the text. Source: Consumer Protection (E-Commerce) (Amendment) Rules, 2026, G.S.R. 789(E). Read 25 December 2026.
+- A yearly self-audit, with a certificate: Follow the 2023 dark patterns guidelines. Check your own platform every year. Display a certificate prominently. It applies to every e-commerce entity. Episode 3 shows how to do it. Rule 4(15), from 1 January 2027.
+- Discounts: show the prior price: Reduced price? Show the prior price next to it. Prior price means the lowest price in the 30 days before you announced the reduction. As we read it, that is not the MRP. Rule 4(13), from 1 January 2027. The 30-day window is our reading of “thirty days prior”.
+- Complaints and business details: Complaint received: Acknowledge within 48 hours. New: Give the customer a copy of the complaint. Resolve: Within one month. Show on your site: Legal name, all branch addresses, website details, customer care and grievance officer contacts. Rules 4(2) and 4(5). The 48 hours and one month have applied since 2020.
+- Also new for every business: Become a partner in the National Consumer Helpline&#x27;s process. Label sponsored listings clearly. Do not mislead people by manipulating search results. Seller&#x27;s name on invoices, in the same size as yours. Imported goods: importer details and full country of origin. Rules 4(6), 4(7), 4(11)(c), 4(12) and 4(14), from 1 January 2027.
+- If you run a marketplace: Explain what decides ranking, most important first, in plain words. Show more details about each seller. Do not use customer data to push your own brand without clear consent. No bundled fees for unrelated services. Loyalty and membership programmes are outside the fee rule. Rules 5(3), 5(6) and 5(7), from 1 January 2027.
+- Your first week: Put your business and grievance details on one page, linked from every footer. Start saving daily prices. Walk through your own site as a customer, on a phone. Remove anything already ticked. Pick the person who will sign your self-audit.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What India&#x27;s amended E-Commerce Rules ask of websites and apps from 1 January 2027, and a plan for your first week.
+
+Topics: One date: 1 January 2027; The yearly self-audit and certificate; Discounts and the 30-day price; Complaints and business details; Sponsored labels, search and invoices; Extra duties for marketplaces; Five things for your first week.
+
+Keywords: e-commerce rules 2026, consumer protection e-commerce rules, e-commerce amendment rules, 1 January 2027, online store rules India, marketplace rules India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/january-2027
+- Not ready yet? Where to start: https://darkpatternsindia.com/india-rules/not-ready-yet
+- India&#x27;s rules for selling online: https://darkpatternsindia.com/india-rules
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- One date: 1 January 2027: India has amended its E-Commerce Rules. The changes start on 1 January 2027. Published in the Gazette on 9 September 2026. They amend the 2020 rules, which stay in force. We found no exemption for small businesses in the text. Source: Consumer Protection (E-Commerce) (Amendment) Rules, 2026, G.S.R. 789(E). Read 25 December 2026.
+- A yearly self-audit, with a certificate: Follow the 2023 dark patterns guidelines. Check your own platform every year. Display a certificate prominently. It applies to every e-commerce entity. Episode 3 shows how to do it. Rule 4(15), from 1 January 2027.
+- Discounts: show the prior price: Reduced price? Show the prior price next to it. Prior price means the lowest price in the 30 days before you announced the reduction. As we read it, that is not the MRP. Rule 4(13), from 1 January 2027. The 30-day window is our reading of “thirty days prior”.
+- Complaints and business details: Complaint received: Acknowledge within 48 hours. New: Give the customer a copy of the complaint. Resolve: Within one month. Show on your site: Legal name, all branch addresses, website details, customer care and grievance officer contacts. Rules 4(2) and 4(5). The 48 hours and one month have applied since 2020.
+- Also new for every business: Become a partner in the National Consumer Helpline&#x27;s process. Label sponsored listings clearly. Do not mislead people by manipulating search results. Seller&#x27;s name on invoices, in the same size as yours. Imported goods: importer details and full country of origin. Rules 4(6), 4(7), 4(11)(c), 4(12) and 4(14), from 1 January 2027.
+- If you run a marketplace: Explain what decides ranking, most important first, in plain words. Show more details about each seller. Do not use customer data to push your own brand without clear consent. No bundled fees for unrelated services. Loyalty and membership programmes are outside the fee rule. Rules 5(3), 5(6) and 5(7), from 1 January 2027.
+- Your first week: Put your business and grievance details on one page, linked from every footer. Start saving daily prices. Walk through your own site as a customer, on a phone. Remove anything already ticked. Pick the person who will sign your self-audit.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep02.m4a" length="1051242" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e02-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:49:00 +0000</pubDate><itunes:duration>254</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/january-2027</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep02.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep02.txt" type="text/plain" language="en"/></item><item><title>Dark Patterns Self-Audit: the Yearly Check for Websites and Apps That Sell</title><description>What rule 4(15) says about the yearly dark pattern self-audit, what it leaves open, and four steps to do it yourself, record it, sign it and display it.
+
+Topics: The rule in its own words; What it leaves open; Who can do it; Four steps: list, walk, record, sign; The limits of a certificate.
+
+Keywords: dark patterns self audit, self audit certificate, rule 4(15), dark pattern certificate, self declaration format, website self audit.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/self-audit-certificate
+- Do your own self-audit: https://darkpatternsindia.com/audit/self-audit-certificate
+- Sample certificate: https://darkpatternsindia.com/audit/sample-declaration
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- What the rule asks: “…conduct yearly self-audit to ensure that its platform is free from dark patterns and a certificate to this effect shall be displayed prominently.” For every e-commerce entity, from 1 January 2027. Rule 4(15), Consumer Protection (E-Commerce) (Amendment) Rules, 2026. Read 25 December 2026.
+- What it leaves open: Format: None is given. Auditor: None is named. The word is “self-audit”. Size of business: We found no exemption. “Prominently”: Not defined. Only on a marketplace?: Our reading: the duty is the marketplace&#x27;s for those sales. Based on the text of the 2020 and 2026 rules. Our reading, not legal advice.
+- Who can do it? You can: Outside help is optional. The statement is always your own. Choose someone who knows the checkout. Choose someone else to look with fresh eyes. An authorised person signs for the business.
+- Step 1: list what you sell through: Each website, on phone and computer. Each app, on Android and iPhone. Pop-ups, emails and messages that lead to a sale. Add-ons from others: checkout, chat, insurance, reviews.
+- Step 2: walk each journey: Search and choose. Product page to cart. Cart to payment. Say no to every offer. Cancel an order or a plan. Make a complaint. At each step, go through the 13 patterns from episode 1.
+- Step 3: write it down: When and how: Date, device, browser or app version. What you saw: A screenshot of each step. What you found: Which pattern, and where. What you changed: Before and after, with dates. What you did not check: Name it honestly.
+- Step 4: sign and display: Business name, and the website or app covered. The period checked, and the date. The 2023 Guidelines, by name. Who signed, and their role. That it is your own declaration, not a government certificate. Link it from your home page, not only the footer. The rule sets no format. These are our suggestions.
+- What a certificate cannot do: It describes the day you checked. Do not sign for journeys you did not check. Check again after a new checkout, theme, app version or offer. Keep the record for the next year&#x27;s audit.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What rule 4(15) says about the yearly dark pattern self-audit, what it leaves open, and four steps to do it yourself, record it, sign it and display it.
+
+Topics: The rule in its own words; What it leaves open; Who can do it; Four steps: list, walk, record, sign; The limits of a certificate.
+
+Keywords: dark patterns self audit, self audit certificate, rule 4(15), dark pattern certificate, self declaration format, website self audit.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/self-audit-certificate
+- Do your own self-audit: https://darkpatternsindia.com/audit/self-audit-certificate
+- Sample certificate: https://darkpatternsindia.com/audit/sample-declaration
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- What the rule asks: “…conduct yearly self-audit to ensure that its platform is free from dark patterns and a certificate to this effect shall be displayed prominently.” For every e-commerce entity, from 1 January 2027. Rule 4(15), Consumer Protection (E-Commerce) (Amendment) Rules, 2026. Read 25 December 2026.
+- What it leaves open: Format: None is given. Auditor: None is named. The word is “self-audit”. Size of business: We found no exemption. “Prominently”: Not defined. Only on a marketplace?: Our reading: the duty is the marketplace&#x27;s for those sales. Based on the text of the 2020 and 2026 rules. Our reading, not legal advice.
+- Who can do it? You can: Outside help is optional. The statement is always your own. Choose someone who knows the checkout. Choose someone else to look with fresh eyes. An authorised person signs for the business.
+- Step 1: list what you sell through: Each website, on phone and computer. Each app, on Android and iPhone. Pop-ups, emails and messages that lead to a sale. Add-ons from others: checkout, chat, insurance, reviews.
+- Step 2: walk each journey: Search and choose. Product page to cart. Cart to payment. Say no to every offer. Cancel an order or a plan. Make a complaint. At each step, go through the 13 patterns from episode 1.
+- Step 3: write it down: When and how: Date, device, browser or app version. What you saw: A screenshot of each step. What you found: Which pattern, and where. What you changed: Before and after, with dates. What you did not check: Name it honestly.
+- Step 4: sign and display: Business name, and the website or app covered. The period checked, and the date. The 2023 Guidelines, by name. Who signed, and their role. That it is your own declaration, not a government certificate. Link it from your home page, not only the footer. The rule sets no format. These are our suggestions.
+- What a certificate cannot do: It describes the day you checked. Do not sign for journeys you did not check. Check again after a new checkout, theme, app version or offer. Keep the record for the next year&#x27;s audit.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep03.m4a" length="1064601" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e03-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:50:00 +0000</pubDate><itunes:duration>257</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/self-audit-certificate</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep03.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep03.txt" type="text/plain" language="en"/></item><item><title>How to Cancel Autopay: What Subscription Websites and Apps Must Make Easy</title><description>How to cancel autopay in Google Pay, why that may not end the subscription, and what the rules expect from a business that sells plans.
+
+Topics: How to cancel autopay in Google Pay; Autopay and the subscription are two things; What a subscription trap is; Free trials and silent renewals; What a fair cancel page looks like.
+
+Keywords: how to cancel autopay, UPI autopay, Google Pay autopay cancel, subscription trap, free trial charges, cancel subscription India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/subscription-trap
+- SaaS billing: https://darkpatternsindia.com/dark-patterns/saas-billing
+- Guide for SaaS and subscriptions: https://darkpatternsindia.com/industries/saas-and-subscriptions
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- Google Pay Help: manage recurring payments: https://support.google.com/pay/india/answer/10840624
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- Why so many people search for this: Joining takes one tap. Leaving takes a search. In India, “how to cancel autopay” is searched about three times as much as “dark patterns”. Google Trends, India, past 12 months, read 25 December 2026. Relative interest, not a count.
+- For the customer: Google Pay, step by step: Open Google Pay and tap your profile picture. Choose Autopay, then the Live tab. Tap the payment you want to stop. Choose Cancel autopay, or Pause. Enter your UPI PIN, then check the status. Google Pay Help (India), read 25 December 2026. Google Pay is a trademark of Google LLC. Menus can change.
+- Autopay and the plan are two things: Autopay: The permission to take money. The subscription: Your agreement with the business. Stopping one may not end the other. Cancel with the business too, and keep the message that confirms it. Our reading. Check the terms of your own plan.
+- What counts as a subscription trap: Making it impossible to cancel, or long and complex. Hiding the way to cancel. Cancellation instructions that are unclear or confusing. Asking for payment details or autopay for a free subscription. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Free trials and quiet renewals: A free trial turns paid, with no notice. A plan renews, and nobody tells the customer. Charging for features people do not use. The Guidelines call this SaaS billing, dark pattern 12. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Already in the rules since 2020: Show customers how to cancel regular payments. Also: which payment methods you take, any fees, and how to contact the payment provider. For businesses that sell their own goods or services. Rule 7(1)(c), Consumer Protection (E-Commerce) Rules, 2020. Read 25 December 2026.
+- A fair way to leave: A Cancel button where the plan is managed. One question at most, and it can be skipped. The end date, and any refund, in plain words. A message that says it is done. Our suggestions.
+- Test it yourself: Join your own plan, as a new customer. Time how long it takes to join. Now leave, and time that. Write down every extra step.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>How to cancel autopay in Google Pay, why that may not end the subscription, and what the rules expect from a business that sells plans.
+
+Topics: How to cancel autopay in Google Pay; Autopay and the subscription are two things; What a subscription trap is; Free trials and silent renewals; What a fair cancel page looks like.
+
+Keywords: how to cancel autopay, UPI autopay, Google Pay autopay cancel, subscription trap, free trial charges, cancel subscription India.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/subscription-trap
+- SaaS billing: https://darkpatternsindia.com/dark-patterns/saas-billing
+- Guide for SaaS and subscriptions: https://darkpatternsindia.com/industries/saas-and-subscriptions
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- Google Pay Help: manage recurring payments: https://support.google.com/pay/india/answer/10840624
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- Why so many people search for this: Joining takes one tap. Leaving takes a search. In India, “how to cancel autopay” is searched about three times as much as “dark patterns”. Google Trends, India, past 12 months, read 25 December 2026. Relative interest, not a count.
+- For the customer: Google Pay, step by step: Open Google Pay and tap your profile picture. Choose Autopay, then the Live tab. Tap the payment you want to stop. Choose Cancel autopay, or Pause. Enter your UPI PIN, then check the status. Google Pay Help (India), read 25 December 2026. Google Pay is a trademark of Google LLC. Menus can change.
+- Autopay and the plan are two things: Autopay: The permission to take money. The subscription: Your agreement with the business. Stopping one may not end the other. Cancel with the business too, and keep the message that confirms it. Our reading. Check the terms of your own plan.
+- What counts as a subscription trap: Making it impossible to cancel, or long and complex. Hiding the way to cancel. Cancellation instructions that are unclear or confusing. Asking for payment details or autopay for a free subscription. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Free trials and quiet renewals: A free trial turns paid, with no notice. A plan renews, and nobody tells the customer. Charging for features people do not use. The Guidelines call this SaaS billing, dark pattern 12. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Already in the rules since 2020: Show customers how to cancel regular payments. Also: which payment methods you take, any fees, and how to contact the payment provider. For businesses that sell their own goods or services. Rule 7(1)(c), Consumer Protection (E-Commerce) Rules, 2020. Read 25 December 2026.
+- A fair way to leave: A Cancel button where the plan is managed. One question at most, and it can be skipped. The end date, and any refund, in plain words. A message that says it is done. Our suggestions.
+- Test it yourself: Join your own plan, as a new customer. Time how long it takes to join. Now leave, and time that. Write down every extra step.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep04.m4a" length="1078947" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e04-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:51:00 +0000</pubDate><itunes:duration>261</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/subscription-trap</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep04.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep04.txt" type="text/plain" language="en"/></item><item><title>Platform Fee and Convenience Fee: How Shopping and Booking Sites Show Them</title><description>What India&#x27;s rules say about how platform, convenience and handling fees are shown, what drip pricing is, and a first-page, last-page test for your own site.
+
+Topics: Is a platform fee legal? What we can answer; What drip pricing is; One total, with a breakup; Bundled fees on marketplaces; The first-page, last-page test.
+
+Keywords: platform fee, convenience fee, drip pricing, handling fee, is platform fee legal, hidden fees.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/drip-pricing
+- Guide for food and grocery: https://darkpatternsindia.com/industries/food-and-grocery
+- Guide for ticketing and events: https://darkpatternsindia.com/industries/ticketing-and-events
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The question everyone asks: “Is platform fee legal in India?” People search for “platform fee” over three times as much as “dark patterns”. It is a small line on the bill, and it annoys people. Google suggestions and Google Trends, India, past 12 months, read 25 December 2026. Relative interest, not a count.
+- What we can answer, and what we cannot: The rules we read do not ban a fee by that name. They deal with how the price is shown. Whether your own fee is allowed is a question for a lawyer. We read the 2023 Guidelines, the Consumer Protection (E-Commerce) Rules, 2020, and the 2026 amendment. Other laws may apply.
+- Drip pricing: Parts of the price are not shown at the start, or are slipped in quietly. ₹899 on the product page. Then a ₹25 platform fee. Then a ₹15 handling fee. Now it is ₹939. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Three more forms of drip pricing: Charging more than the amount shown at checkout. Calling something free, without saying that a purchase is needed to go on. Making people buy something extra to use what they already paid for. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- One total, with a breakup: The total price as one figure. A breakup of every charge: delivery, handling and the like. Compulsory and optional charges, and the tax. For businesses that sell their own goods or services. Rule 7(1)(e), Consumer Protection (E-Commerce) Rules, 2020. In force since 2020.
+- Marketplaces: no bundled fees: From 1 January 2027, a marketplace must not collect bundled fees for services unrelated to the platform. Loyalty and membership programmes are outside this rule. Rule 5(7), Consumer Protection (E-Commerce) (Amendment) Rules, 2026.
+- Before and after: Before: Menu says ₹199. At payment: + packing ₹30, + handling ₹19. After: Menu says ₹248, with each fee named: food ₹199, packing ₹30, handling ₹19. The customer pays the same. Only one of them feels fair. A made-up example.
+- The first-page, last-page test: Pick one product, and write down the first price you see. Go up to payment, and write down the last price. Explain every rupee between the two. Move each of those fees to the first page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What India&#x27;s rules say about how platform, convenience and handling fees are shown, what drip pricing is, and a first-page, last-page test for your own site.
+
+Topics: Is a platform fee legal? What we can answer; What drip pricing is; One total, with a breakup; Bundled fees on marketplaces; The first-page, last-page test.
+
+Keywords: platform fee, convenience fee, drip pricing, handling fee, is platform fee legal, hidden fees.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/drip-pricing
+- Guide for food and grocery: https://darkpatternsindia.com/industries/food-and-grocery
+- Guide for ticketing and events: https://darkpatternsindia.com/industries/ticketing-and-events
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The question everyone asks: “Is platform fee legal in India?” People search for “platform fee” over three times as much as “dark patterns”. It is a small line on the bill, and it annoys people. Google suggestions and Google Trends, India, past 12 months, read 25 December 2026. Relative interest, not a count.
+- What we can answer, and what we cannot: The rules we read do not ban a fee by that name. They deal with how the price is shown. Whether your own fee is allowed is a question for a lawyer. We read the 2023 Guidelines, the Consumer Protection (E-Commerce) Rules, 2020, and the 2026 amendment. Other laws may apply.
+- Drip pricing: Parts of the price are not shown at the start, or are slipped in quietly. ₹899 on the product page. Then a ₹25 platform fee. Then a ₹15 handling fee. Now it is ₹939. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- Three more forms of drip pricing: Charging more than the amount shown at checkout. Calling something free, without saying that a purchase is needed to go on. Making people buy something extra to use what they already paid for. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- One total, with a breakup: The total price as one figure. A breakup of every charge: delivery, handling and the like. Compulsory and optional charges, and the tax. For businesses that sell their own goods or services. Rule 7(1)(e), Consumer Protection (E-Commerce) Rules, 2020. In force since 2020.
+- Marketplaces: no bundled fees: From 1 January 2027, a marketplace must not collect bundled fees for services unrelated to the platform. Loyalty and membership programmes are outside this rule. Rule 5(7), Consumer Protection (E-Commerce) (Amendment) Rules, 2026.
+- Before and after: Before: Menu says ₹199. At payment: + packing ₹30, + handling ₹19. After: Menu says ₹248, with each fee named: food ₹199, packing ₹30, handling ₹19. The customer pays the same. Only one of them feels fair. A made-up example.
+- The first-page, last-page test: Pick one product, and write down the first price you see. Go up to payment, and write down the last price. Explain every rupee between the two. Move each of those fees to the first page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep05.m4a" length="1092224" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e05-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:52:00 +0000</pubDate><itunes:duration>264</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/drip-pricing</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep05.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep05.txt" type="text/plain" language="en"/></item><item><title>Grievance Officer: What Every Website or App That Sells Online Must Show</title><description>Who a grievance officer is, what your website must show, the 48-hour and one-month limits, and your part in the National Consumer Helpline.
+
+Topics: Who a grievance officer is; What to show on your site; 48 hours and one month; The new copy of the complaint; The National Consumer Helpline, 1915.
+
+Keywords: grievance officer, National Consumer Helpline, 1915, consumer complaint online, 48 hours acknowledgement, complaints page.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/january-2027
+- Our own complaints page, as an example: https://darkpatternsindia.com/grievances
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- National Consumer Helpline: https://consumerhelpline.gov.in
+- The Policy Edge: what 81 D2C storefronts reveal: https://policyedge.in/p/field-notes-what-81-d2c-storefronts-reveal-before-indias-dark-pattern-self-audit-begins
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- Who is a grievance officer?: The named person who answers for complaints. Every e-commerce entity must appoint one. It can be someone who already works for you, in our reading. Customers must be able to find and reach them. Rule 4(4), Consumer Protection (E-Commerce) Rules, 2020.
+- What your site must show: Name: Of the grievance officer. Designation: Their role in the business. Contact details: Such as email and phone. From 1 January 2027, the rule also names email, landline and mobile numbers of customer care and the officer. Rules 4(2) and 4(4), with the 2026 amendment.
+- The clock starts at once: Within 48 hours: Acknowledge the complaint. From 1 January 2027: Give the customer a copy of the complaint, as recorded. Within one month: Resolve it, counted from the day you received it. Rule 4(5), with the 2026 amendment.
+- How common is the gap?: 81 store websites were checked. 26 named a grievance officer with contact details. 8 mentioned an officer, without contact details. 47 showed neither, on the pages examined. Atharv Vihan, Field Notes, The Policy Edge, 17 November 2026. Not our study.
+- If the customer is still stuck: National Consumer Helpline: call 1915, 8 am to 8 pm. WhatsApp: 88000 01915. It passes the complaint to the company and tracks it. consumerhelpline.gov.in, read 25 December 2026. It works before any court case.
+- Your part: become a partner: From 1 January 2027, every e-commerce entity shall become a partner in the helpline&#x27;s process. Before that date: on a “best effort” basis. The helpline&#x27;s own site describes joining as free, and as voluntary. Rule 4(7), with the 2026 amendment. consumerhelpline.gov.in, read 25 December 2026.
+- A complaints page that works: One page, linked from every footer and inside your app. Name, role, email, phone. What will happen, and by when. A ticket number for each complaint. Ticket number: rule 7(1)(f), for businesses that sell their own goods or services.
+- Test it with your own complaint: Ask a friend to find your grievance officer, on a phone. Send a complaint to that address. Note when the reply comes, and what it includes. Fix whatever was slow or missing.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>Who a grievance officer is, what your website must show, the 48-hour and one-month limits, and your part in the National Consumer Helpline.
+
+Topics: Who a grievance officer is; What to show on your site; 48 hours and one month; The new copy of the complaint; The National Consumer Helpline, 1915.
+
+Keywords: grievance officer, National Consumer Helpline, 1915, consumer complaint online, 48 hours acknowledgement, complaints page.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/january-2027
+- Our own complaints page, as an example: https://darkpatternsindia.com/grievances
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- National Consumer Helpline: https://consumerhelpline.gov.in
+- The Policy Edge: what 81 D2C storefronts reveal: https://policyedge.in/p/field-notes-what-81-d2c-storefronts-reveal-before-indias-dark-pattern-self-audit-begins
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- Who is a grievance officer?: The named person who answers for complaints. Every e-commerce entity must appoint one. It can be someone who already works for you, in our reading. Customers must be able to find and reach them. Rule 4(4), Consumer Protection (E-Commerce) Rules, 2020.
+- What your site must show: Name: Of the grievance officer. Designation: Their role in the business. Contact details: Such as email and phone. From 1 January 2027, the rule also names email, landline and mobile numbers of customer care and the officer. Rules 4(2) and 4(4), with the 2026 amendment.
+- The clock starts at once: Within 48 hours: Acknowledge the complaint. From 1 January 2027: Give the customer a copy of the complaint, as recorded. Within one month: Resolve it, counted from the day you received it. Rule 4(5), with the 2026 amendment.
+- How common is the gap?: 81 store websites were checked. 26 named a grievance officer with contact details. 8 mentioned an officer, without contact details. 47 showed neither, on the pages examined. Atharv Vihan, Field Notes, The Policy Edge, 17 November 2026. Not our study.
+- If the customer is still stuck: National Consumer Helpline: call 1915, 8 am to 8 pm. WhatsApp: 88000 01915. It passes the complaint to the company and tracks it. consumerhelpline.gov.in, read 25 December 2026. It works before any court case.
+- Your part: become a partner: From 1 January 2027, every e-commerce entity shall become a partner in the helpline&#x27;s process. Before that date: on a “best effort” basis. The helpline&#x27;s own site describes joining as free, and as voluntary. Rule 4(7), with the 2026 amendment. consumerhelpline.gov.in, read 25 December 2026.
+- A complaints page that works: One page, linked from every footer and inside your app. Name, role, email, phone. What will happen, and by when. A ticket number for each complaint. Ticket number: rule 7(1)(f), for businesses that sell their own goods or services.
+- Test it with your own complaint: Ask a friend to find your grievance officer, on a phone. Send a complaint to that address. Note when the reply comes, and what it includes. Fix whatever was slow or missing.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep06.m4a" length="1107848" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e06-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:53:00 +0000</pubDate><itunes:duration>268</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/january-2027</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep06.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep06.txt" type="text/plain" language="en"/></item><item><title>Hidden Charges at Checkout: Basket Sneaking on Shopping and Travel Sites</title><description>What basket sneaking means, the Guidelines&#x27; own examples, what does not count, and how to find an extra that crept into your own cart.
+
+Topics: What basket sneaking means; The Guidelines&#x27; own examples; Donations count too; What is not basket sneaking; Pre-ticked consent to buy; Where extras creep in.
+
+Keywords: hidden charges, basket sneaking, pre-ticked insurance, extra charges at checkout, cart extras, travel insurance added.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/basket-sneaking
+- Guide for travel and hotels: https://darkpatternsindia.com/industries/travel-and-hotels
+- Guide for online stores: https://darkpatternsindia.com/industries/online-stores
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- One item chosen, two on the bill: Flight ticket ₹4,200. ☑ Travel insurance ₹299. To pay ₹4,499. The customer chose a ticket. The insurance was ticked for them... A made-up booking, for illustration.
+- What basket sneaking means: Adding extra items at checkout without the user&#x27;s consent, so that the total goes up. Products. Services. Payments to charity, or donations. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- The Guidelines&#x27; own examples: A paid extra added to the cart with a pre-ticked box. A single salon visit, with a salon subscription added at checkout. Travel insurance added when someone buys a flight ticket. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- What is not basket sneaking: Free samples, and free extra services. Necessary fees that are disclosed at the time of purchase. Such as delivery charges, gift wrapping, and government taxes. Guidelines, 2023, Annexure 1, paragraph 2. A fee can still be drip pricing if it appears late: see episode 5.
+- An older rule about ticked boxes: Consent to buy needs a clear action by the customer. It cannot be recorded automatically, and that includes pre-ticked boxes. Rule 4(9), Consumer Protection (E-Commerce) Rules, 2020.
+- Where extras creep in: Add-on apps for your store. Insurance and “protection plan” boxes. Donation boxes and tips. Gift wrap, and priority delivery. Offers added by the checkout provider. Someone may have switched them on years ago.
+- How to fix it: Leave every paid extra unticked. Show its price next to the box. Make “no” as easy as “yes”. Ask partners, in writing, for the unticked version.
+- Check your own cart: Add one item, on a phone. Go to the payment step without touching any box. Count the lines on the bill. One item, plus disclosed fees and tax. Anything else needs a reason.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What basket sneaking means, the Guidelines&#x27; own examples, what does not count, and how to find an extra that crept into your own cart.
+
+Topics: What basket sneaking means; The Guidelines&#x27; own examples; Donations count too; What is not basket sneaking; Pre-ticked consent to buy; Where extras creep in.
+
+Keywords: hidden charges, basket sneaking, pre-ticked insurance, extra charges at checkout, cart extras, travel insurance added.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/basket-sneaking
+- Guide for travel and hotels: https://darkpatternsindia.com/industries/travel-and-hotels
+- Guide for online stores: https://darkpatternsindia.com/industries/online-stores
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- One item chosen, two on the bill: Flight ticket ₹4,200. ☑ Travel insurance ₹299. To pay ₹4,499. The customer chose a ticket. The insurance was ticked for them... A made-up booking, for illustration.
+- What basket sneaking means: Adding extra items at checkout without the user&#x27;s consent, so that the total goes up. Products. Services. Payments to charity, or donations. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- The Guidelines&#x27; own examples: A paid extra added to the cart with a pre-ticked box. A single salon visit, with a salon subscription added at checkout. Travel insurance added when someone buys a flight ticket. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- What is not basket sneaking: Free samples, and free extra services. Necessary fees that are disclosed at the time of purchase. Such as delivery charges, gift wrapping, and government taxes. Guidelines, 2023, Annexure 1, paragraph 2. A fee can still be drip pricing if it appears late: see episode 5.
+- An older rule about ticked boxes: Consent to buy needs a clear action by the customer. It cannot be recorded automatically, and that includes pre-ticked boxes. Rule 4(9), Consumer Protection (E-Commerce) Rules, 2020.
+- Where extras creep in: Add-on apps for your store. Insurance and “protection plan” boxes. Donation boxes and tips. Gift wrap, and priority delivery. Offers added by the checkout provider. Someone may have switched them on years ago.
+- How to fix it: Leave every paid extra unticked. Show its price next to the box. Make “no” as easy as “yes”. Ask partners, in writing, for the unticked version.
+- Check your own cart: Add one item, on a phone. Go to the payment step without touching any box. Count the lines on the bill. One item, plus disclosed fees and tax. Anything else needs a reason.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep07.m4a" length="1067132" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e07-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:54:00 +0000</pubDate><itunes:duration>258</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/basket-sneaking</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep07.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep07.txt" type="text/plain" language="en"/></item><item><title>Lowest Price in 30 Days: India&#x27;s New Discount Rule for Online Stores</title><description>The prior price rule from 1 January 2027: the lowest price in 30 days, worked examples, the price record to keep, and what the rule leaves open.
+
+Topics: Was it ever that price?; The new rule; Prior price is not the MRP; Worked examples; The records to keep; What the rule leaves open.
+
+Keywords: lowest price in 30 days, prior price, discount rules India, MRP discount, price history, rule 4(13).
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/prior-price-30-days
+- Bait and switch: https://darkpatternsindia.com/dark-patterns/bait-and-switch
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- “Was ₹1,999, now ₹899”: Was it ever ₹1,999? A discount means something only if the earlier price was real. A made-up example.
+- The rule from 1 January 2027: Announce a price reduction, and you must show the prior price along with the reduced price. Goods and services. The e-commerce entity, or the seller. Rule 4(13), Consumer Protection (E-Commerce) (Amendment) Rules, 2026. Read 25 December 2026.
+- What is the prior price?: The lowest price in the 30 days before you announced the reduction. Not the MRP. Not the price you charged most often. Even if the lowest price lasted for one day. Our reading. The rule&#x27;s words: “the lowest price of a good or service thirty days prior to the announcement of price reduction”.
+- Three examples: Last 30 days: ₹1,200 all month; New price: ₹899; Show as prior price: ₹1,200. Last 30 days: ₹1,200, but ₹999 one weekend; New price: ₹899; Show as prior price: ₹999. Last 30 days: MRP ₹1,500, sold at ₹1,100; New price: ₹899; Show as prior price: ₹1,100. Our reading of rule 4(13), with sample prices.
+- Back-to-back sales: Today&#x27;s sale price becomes part of next month&#x27;s 30 days. Sell at ₹899 this week, go back to ₹1,200, and announce ₹899 again within 30 days: the prior price is ₹899. There is no reduction to show. Our reading, with sample prices.
+- The record you need: One price a day, for each item. With the date. Separate sizes and colours, if prices differ. Keep it for at least a year: our suggestion. A spreadsheet is enough for a small store.
+- What the rule does not spell out: New products: On sale for less than 30 days. Our reading: show the lowest price since launch, and say so. Coupons and bank offers: Not mentioned. Showing the prior price is the safer choice. Open questions. Ask a lawyer about your own case.
+- Before your next sale: Look up the lowest price in the last 30 days, item by item. Put that number in the “was” field, not the MRP. If the new price is not lower, do not call it a reduction. Save a dated screenshot of the sale page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>The prior price rule from 1 January 2027: the lowest price in 30 days, worked examples, the price record to keep, and what the rule leaves open.
+
+Topics: Was it ever that price?; The new rule; Prior price is not the MRP; Worked examples; The records to keep; What the rule leaves open.
+
+Keywords: lowest price in 30 days, prior price, discount rules India, MRP discount, price history, rule 4(13).
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/india-rules/prior-price-30-days
+- Bait and switch: https://darkpatternsindia.com/dark-patterns/bait-and-switch
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- “Was ₹1,999, now ₹899”: Was it ever ₹1,999? A discount means something only if the earlier price was real. A made-up example.
+- The rule from 1 January 2027: Announce a price reduction, and you must show the prior price along with the reduced price. Goods and services. The e-commerce entity, or the seller. Rule 4(13), Consumer Protection (E-Commerce) (Amendment) Rules, 2026. Read 25 December 2026.
+- What is the prior price?: The lowest price in the 30 days before you announced the reduction. Not the MRP. Not the price you charged most often. Even if the lowest price lasted for one day. Our reading. The rule&#x27;s words: “the lowest price of a good or service thirty days prior to the announcement of price reduction”.
+- Three examples: Last 30 days: ₹1,200 all month; New price: ₹899; Show as prior price: ₹1,200. Last 30 days: ₹1,200, but ₹999 one weekend; New price: ₹899; Show as prior price: ₹999. Last 30 days: MRP ₹1,500, sold at ₹1,100; New price: ₹899; Show as prior price: ₹1,100. Our reading of rule 4(13), with sample prices.
+- Back-to-back sales: Today&#x27;s sale price becomes part of next month&#x27;s 30 days. Sell at ₹899 this week, go back to ₹1,200, and announce ₹899 again within 30 days: the prior price is ₹899. There is no reduction to show. Our reading, with sample prices.
+- The record you need: One price a day, for each item. With the date. Separate sizes and colours, if prices differ. Keep it for at least a year: our suggestion. A spreadsheet is enough for a small store.
+- What the rule does not spell out: New products: On sale for less than 30 days. Our reading: show the lowest price since launch, and say so. Coupons and bank offers: Not mentioned. Showing the prior price is the safer choice. Open questions. Ask a lawyer about your own case.
+- Before your next sale: Look up the lowest price in the last 30 days, item by item. Put that number in the “was” field, not the MRP. If the new price is not lower, do not call it a reduction. Save a dated screenshot of the sale page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep08.m4a" length="1087971" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e08-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:55:00 +0000</pubDate><itunes:duration>263</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/india-rules/prior-price-30-days</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep08.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep08.txt" type="text/plain" language="en"/></item><item><title>Fake Countdown Timers: What Online Stores and Ticket Sites Must Avoid</title><description>What false urgency means, when a timer or a stock message is fine, four questions to ask about each one, and how to test your own site.
+
+Topics: The timer that starts again; What false urgency means; When urgency is fine; Four questions for every timer; Where the fakes come from; How to test your own site.
+
+Keywords: fake countdown timer, false urgency, only 2 left, countdown timer app, fake scarcity, limited time offer.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/false-urgency
+- Guide for ticketing and events: https://darkpatternsindia.com/industries/ticketing-and-events
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The timer that starts again: Offer ends in 09:59. Refresh the page. Offer ends in 09:59. A made-up example.
+- What false urgency means: Falsely stating or implying urgency or scarcity, to push someone into buying or acting at once. Showing false popularity. Saying that stock is more limited than it is. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- The Guidelines&#x27; own examples: “Only 2 rooms left! 30 others are looking at this right now”. Their point: false data about high demand, without the right context. Also: calling a sale “exclusive”, for a limited time and a select group, when it is not. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- When urgency is fine: The sale really ends at midnight, and the price really goes up. The stock count comes from your stock system. The show, the batch or the flight has a fixed date. True urgency helps the customer. False urgency uses them. Our reading.
+- Four questions for every timer: What exactly ends? When, by date and time? What happens after that? Where does the number come from? If you cannot answer all four, take it down.
+- Where the fakes come from: A countdown add-on that starts again for each visitor. A theme with sample numbers left in. “People are viewing this” made from random numbers. “Low stock” shown on every product.
+- Say it honestly: Instead of: Hurry! Offer ends in 09:59. Say: Sale price until Sunday 10 January, 11:59 pm. Instead of: 30 people are looking at this. Say: 4 left in stock, only when it is true.
+- Test it yourself: Open the page in a private window, and note the timer. Refresh, and compare. Try another phone, and compare. Come back after the timer should have ended.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What false urgency means, when a timer or a stock message is fine, four questions to ask about each one, and how to test your own site.
+
+Topics: The timer that starts again; What false urgency means; When urgency is fine; Four questions for every timer; Where the fakes come from; How to test your own site.
+
+Keywords: fake countdown timer, false urgency, only 2 left, countdown timer app, fake scarcity, limited time offer.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/dark-patterns/false-urgency
+- Guide for ticketing and events: https://darkpatternsindia.com/industries/ticketing-and-events
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The timer that starts again: Offer ends in 09:59. Refresh the page. Offer ends in 09:59. A made-up example.
+- What false urgency means: Falsely stating or implying urgency or scarcity, to push someone into buying or acting at once. Showing false popularity. Saying that stock is more limited than it is. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- The Guidelines&#x27; own examples: “Only 2 rooms left! 30 others are looking at this right now”. Their point: false data about high demand, without the right context. Also: calling a sale “exclusive”, for a limited time and a select group, when it is not. Source: Guidelines for Prevention and Regulation of Dark Patterns, 2023, Annexure 1. Read 25 December 2026.
+- When urgency is fine: The sale really ends at midnight, and the price really goes up. The stock count comes from your stock system. The show, the batch or the flight has a fixed date. True urgency helps the customer. False urgency uses them. Our reading.
+- Four questions for every timer: What exactly ends? When, by date and time? What happens after that? Where does the number come from? If you cannot answer all four, take it down.
+- Where the fakes come from: A countdown add-on that starts again for each visitor. A theme with sample numbers left in. “People are viewing this” made from random numbers. “Low stock” shown on every product.
+- Say it honestly: Instead of: Hurry! Offer ends in 09:59. Say: Sale price until Sunday 10 January, 11:59 pm. Instead of: 30 people are looking at this. Say: 4 left in stock, only when it is true.
+- Test it yourself: Open the page in a private window, and note the timer. Refresh, and compare. Try another phone, and compare. Come back after the timer should have ended.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep09.m4a" length="1045500" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e09-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:56:00 +0000</pubDate><itunes:duration>252</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/dark-patterns/false-urgency</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep09.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep09.txt" type="text/plain" language="en"/></item><item><title>Pre-Ticked Checkbox: What We Found at 38 Indian Online Store Checkouts</title><description>Our December 2026 study of Indian store checkouts: on 26 of 38, the marketing box was already ticked. What it means, what it does not, and how to change it.
+
+Topics: The box under the email field; How we did the study; 26 of 38 already ticked; By checkout provider; Why this is not one of the 13; How to change it; The limits of the study.
+
+Keywords: pre ticked checkbox, marketing consent, Shopify checkout marketing, GoKwik checkout, checkout study India, email opt in.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/checkout-box-study
+- Guide for Shopify stores: https://darkpatternsindia.com/platforms/shopify
+- Interface interference: https://darkpatternsindia.com/dark-patterns/interface-interference
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- The full study, an open report, not peer reviewed: https://doi.org/10.5281/zenodo.25470483
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The small box at checkout: Email you@example.com. ☑ Email me with news and offers. Did the customer tick that? Or was it ticked for them? A made-up checkout, for illustration.
+- What we did: 60 Indian direct-to-consumer stores, as seen on a phone. One guest visit to each, on 20 December 2026. We reached a real checkout screen on 38. We stopped before entering any personal details. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed. Script-made visits; AI read the screenshots, then one person looked through all 42.
+- What we found: Already ticked: 26 of 38 checkouts. Shown, not ticked: 7. No marketing box: 5. About two in three were ticked for the customer. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed.
+- By checkout provider: Checkout: Shopify&#x27;s own checkout; Boxes already ticked: 14 of 20. Checkout: GoKwik; Boxes already ticked: 7 of 8. Checkout: Other providers we saw; Boxes already ticked: 5 of 5. Small numbers: do not read this as a ranking. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed. Names belong to their owners. We are not affiliated with them.
+- What this is not: Marketing boxes are not named among the 13 dark patterns. So we report them separately, and make no legal finding. Different: a paid extra already ticked. See episode 7. Different: consent to buy already ticked. See rule 4(9). Guidelines, 2023, Annexure 1; Consumer Protection (E-Commerce) Rules, 2020.
+- It is a setting: Six of the seven stores with an empty box used the same checkout as most of the ticked ones. So the store could choose. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed.
+- How to change it: On Shopify: Settings, then Checkout. Find the marketing options, and turn off the preselected box. On another provider: ask how to show the box empty, and get the answer in writing. Then place a test order on a phone, signed out. Keep a dated screenshot. Menus can change. Check your provider&#x27;s own help page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>Our December 2026 study of Indian store checkouts: on 26 of 38, the marketing box was already ticked. What it means, what it does not, and how to change it.
+
+Topics: The box under the email field; How we did the study; 26 of 38 already ticked; By checkout provider; Why this is not one of the 13; How to change it; The limits of the study.
+
+Keywords: pre ticked checkbox, marketing consent, Shopify checkout marketing, GoKwik checkout, checkout study India, email opt in.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/checkout-box-study
+- Guide for Shopify stores: https://darkpatternsindia.com/platforms/shopify
+- Interface interference: https://darkpatternsindia.com/dark-patterns/interface-interference
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+- The full study, an open report, not peer reviewed: https://doi.org/10.5281/zenodo.25470483
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- The small box at checkout: Email you@example.com. ☑ Email me with news and offers. Did the customer tick that? Or was it ticked for them? A made-up checkout, for illustration.
+- What we did: 60 Indian direct-to-consumer stores, as seen on a phone. One guest visit to each, on 20 December 2026. We reached a real checkout screen on 38. We stopped before entering any personal details. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed. Script-made visits; AI read the screenshots, then one person looked through all 42.
+- What we found: Already ticked: 26 of 38 checkouts. Shown, not ticked: 7. No marketing box: 5. About two in three were ticked for the customer. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed.
+- By checkout provider: Checkout: Shopify&#x27;s own checkout; Boxes already ticked: 14 of 20. Checkout: GoKwik; Boxes already ticked: 7 of 8. Checkout: Other providers we saw; Boxes already ticked: 5 of 5. Small numbers: do not read this as a ranking. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed. Names belong to their owners. We are not affiliated with them.
+- What this is not: Marketing boxes are not named among the 13 dark patterns. So we report them separately, and make no legal finding. Different: a paid extra already ticked. See episode 7. Different: consent to buy already ticked. See rule 4(9). Guidelines, 2023, Annexure 1; Consumer Protection (E-Commerce) Rules, 2020.
+- It is a setting: Six of the seven stores with an empty box used the same checkout as most of the ticked ones. So the store could choose. Our study, 20 December 2026: doi.org/10.5281/zenodo.25470483. An open report, not peer reviewed.
+- How to change it: On Shopify: Settings, then Checkout. Find the marketing options, and turn off the preselected box. On another provider: ask how to show the box empty, and get the answer in writing. Then place a test order on a phone, signed out. Keep a dated screenshot. Menus can change. Check your provider&#x27;s own help page.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep10.m4a" length="1056104" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e10-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:57:00 +0000</pubDate><itunes:duration>255</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/checkout-box-study</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep10.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep10.txt" type="text/plain" language="en"/></item><item><title>Dark Patterns Audit: What DarkPatternsIndia.com Does, and How to Get Help</title><description>What DarkPatternsIndia.com does, in detail: what is free, what each check tests, what the report shows, and how we help you prepare your own certificate.
+
+Topics: You can do this yourself; Who we are, and what we are not; What is free, for everyone; What the free scan sees, and what it cannot; Which check fits your business; How many of the 13 patterns each check tests; What is in the report; How an audit works, step by step; Your certificate: what we prepare, and what you sign; Help with fixes, and monitoring; What we will not do.
+
+Keywords: dark patterns audit, website audit India, free website scan, self audit help, certificate help, DarkPatternsIndia.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/solutions
+- How we check: https://darkpatternsindia.com/audit/how-we-check
+- Sample report: https://darkpatternsindia.com/audit/sample-report
+- Sample certificate: https://darkpatternsindia.com/audit/sample-declaration
+- About us: https://darkpatternsindia.com/about
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- You can do this yourself: Episodes 1 to 10 are the guide. The 13 patterns: episode 1. The rules: episode 2. The four steps: episode 3. Where to look: episodes 4 to 10.
+- Who we are, and what we are not: We are: A private service of DJAX Technologies Private Limited, an Indian company registered in 2008. Developed by Secular Labs. We are not: A government body, a law firm or a certifier. We do not act for the Central Consumer Protection Authority. darkpatternsindia.com/about.
+- What is free, for everyone: A free scan of your website. A page on each of the 13 patterns, with examples and fixes. The rules in plain words, with links to the official text. Guides by industry, and for Shopify, WooCommerce, Magento, Wix and custom-built sites. Sample certificate, sample report and our own studies. darkpatternsindia.com. No sign-up for any of these.
+- Start with the free scan: It reads: Up to 5 public pages, and up to 4 policy pages. It shows: How many possible problems it saw, two of them in full, and which business details it found. It cannot see: Your cart and checkout, pages behind a sign-in, or mobile apps. It cannot know: Whether “only 2 left” is true. That needs your records. darkpatternsindia.com/scan. Results: a private link, deleted after 30 days.
+- Which check fits you?: Your own website: Basic audit. A cart or a booking flow: Basic + Buyer Path Check: we go through it like a buyer, and stop before payment. An Android or iOS app: App Check: a person tests it on a real phone. Only on a marketplace: Seller Listing Check. No declaration, as that duty falls on the marketplace. The marketplace point is our reading. Plans: darkpatternsindia.com/solutions.
+- What each check tests: Free scan: Parts of 9 patterns, by software only. Basic: 9 patterns tested, your answers on the other 4. Basic + Buyer Path: 11 patterns tested, your answers on the other 2. App Check: All 13, tested by us or answered by you. No package tests everything.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</description><itunes:summary>What DarkPatternsIndia.com does, in detail: what is free, what each check tests, what the report shows, and how we help you prepare your own certificate.
+
+Topics: You can do this yourself; Who we are, and what we are not; What is free, for everyone; What the free scan sees, and what it cannot; Which check fits your business; How many of the 13 patterns each check tests; What is in the report; How an audit works, step by step; Your certificate: what we prepare, and what you sign; Help with fixes, and monitoring; What we will not do.
+
+Keywords: dark patterns audit, website audit India, free website scan, self audit help, certificate help, DarkPatternsIndia.
+
+Sources and links
+- This episode&#x27;s page: https://darkpatternsindia.com/solutions
+- How we check: https://darkpatternsindia.com/audit/how-we-check
+- Sample report: https://darkpatternsindia.com/audit/sample-report
+- Sample certificate: https://darkpatternsindia.com/audit/sample-declaration
+- About us: https://darkpatternsindia.com/about
+- The official documents (PDFs): https://darkpatternsindia.com/india-rules/official-documents
+
+Chapters and a plain-text transcript are attached to this episode.
+
+Key points, slide by slide:
+- You can do this yourself: Episodes 1 to 10 are the guide. The 13 patterns: episode 1. The rules: episode 2. The four steps: episode 3. Where to look: episodes 4 to 10.
+- Who we are, and what we are not: We are: A private service of DJAX Technologies Private Limited, an Indian company registered in 2008. Developed by Secular Labs. We are not: A government body, a law firm or a certifier. We do not act for the Central Consumer Protection Authority. darkpatternsindia.com/about.
+- What is free, for everyone: A free scan of your website. A page on each of the 13 patterns, with examples and fixes. The rules in plain words, with links to the official text. Guides by industry, and for Shopify, WooCommerce, Magento, Wix and custom-built sites. Sample certificate, sample report and our own studies. darkpatternsindia.com. No sign-up for any of these.
+- Start with the free scan: It reads: Up to 5 public pages, and up to 4 policy pages. It shows: How many possible problems it saw, two of them in full, and which business details it found. It cannot see: Your cart and checkout, pages behind a sign-in, or mobile apps. It cannot know: Whether “only 2 left” is true. That needs your records. darkpatternsindia.com/scan. Results: a private link, deleted after 30 days.
+- Which check fits you?: Your own website: Basic audit. A cart or a booking flow: Basic + Buyer Path Check: we go through it like a buyer, and stop before payment. An Android or iOS app: App Check: a person tests it on a real phone. Only on a marketplace: Seller Listing Check. No declaration, as that duty falls on the marketplace. The marketplace point is our reading. Plans: darkpatternsindia.com/solutions.
+- What each check tests: Free scan: Parts of 9 patterns, by software only. Basic: 9 patterns tested, your answers on the other 4. Basic + Buyer Path: 11 patterns tested, your answers on the other 2. App Check: All 13, tested by us or answered by you. No package tests everything.
+
+Your self-audit certificate is your own declaration, signed in your business&#x27;s name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/darkpatternsindia-podcast/audio/ep11.m4a" length="1589297" type="audio/x-m4a"/><guid isPermaLink="false">darkpatternsindia-podcast-s1-e11-podcastindex</guid>
+<pubDate>Sat, 26 Dec 2026 05:58:00 +0000</pubDate><itunes:duration>384</itunes:duration><itunes:episode>11</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://darkpatternsindia.com/solutions</link><podcast:chapters url="https://secular-labs.github.io/darkpatternsindia-podcast/chapters/ep11.json" type="application/json+chapters"/><podcast:transcript url="https://secular-labs.github.io/darkpatternsindia-podcast/transcripts/ep11.txt" type="text/plain" language="en"/></item>
+</channel></rss>

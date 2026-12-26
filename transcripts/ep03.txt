@@ -1,0 +1,58 @@
+Dark Patterns Self-Audit: the Yearly Check for Websites and Apps That Sell
+Dark Patterns in India: for websites and apps that sell online, episode 3 of 11
+
+Dark Patterns Self-Audit: the Yearly Check for Websites and Apps That Sell
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode three: Dark patterns self-audit. The yearly check for websites and apps that sell. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+What the rule asks
+
+The rule is one sentence long. Every e-commerce entity shall follow the dark patterns guidelines. It shall also conduct a yearly self-audit, to ensure that its platform is free from dark patterns. And a certificate to this effect shall be displayed prominently. That is the whole duty. It starts on the first of January, twenty twenty-seven.
+
+
+What it leaves open
+
+What the rule does not say matters just as much. It gives no format for the audit, or for the certificate. It does not name an auditor. It does not define the word prominently. And we found no exemption for small businesses. If you sell only through someone else's marketplace, our reading is that the duty for those sales is the marketplace's. Your own website, if you have one, is yours to check.
+
+
+Who can do it? You can
+
+So who can do it? You can. Nothing in the rule says you must hire anyone, including us. Outside help is optional, and the statement is always your own. It works best with two people. One who knows the checkout well, and one who has never used it, and will notice what looks odd. Then a person who is authorised to sign for the business, such as a director, a partner or the owner, signs it.
+
+
+Step 1: list what you sell through
+
+Step one. Make a list of everything you sell through. Each website, on a phone and on a computer. Each app, on Android and on iPhone. Pop-ups, emails and messages that lead to a sale. And do not forget the parts that came from someone else: the checkout, the chat window, an insurance offer, a reviews box. Your customer sees them all as your shop.
+
+
+Step 2: walk each journey
+
+Step two. Walk each journey, the way a customer would. Search and choose. Go from the product page to the cart, and from the cart to payment. Say no to every offer. Cancel an order, or a plan. Make a complaint. At each step, go through the thirteen patterns from episode one, and ask: is any of them here?
+
+
+Step 3: write it down
+
+Step three. Write it down. The date, the device, and the browser or the app version. A screenshot of each step. What you found, and where. What you changed, with a picture from before and after. And what you did not check. Name that honestly. If anyone asks you later how you reached your conclusion, this record is your answer.
+
+
+Step 4: sign and display
+
+Step four. Fix what you found, then sign and display. A clear certificate names your business, and the website or app it covers. It gives the period you checked, and the date. It names the guidelines. It says who signed, and in what role. And it says plainly that this is your own declaration, not a government certificate. Link it from your home page, and not only from the footer. If you have an app, show it there as well.
+
+
+What a certificate cannot do
+
+Last, know its limits. A self-audit describes the day you checked. Shops change every week. So check again after a new checkout, a new theme, a new app version, or a new kind of offer. Do not sign for journeys that you did not check. And keep the record, because next year you will start from it.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

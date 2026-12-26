@@ -1,0 +1,58 @@
+Dark Patterns: 13 Banned Tricks to Check If You Take Payments Online
+Dark Patterns in India: for websites and apps that sell online, episode 1 of 11
+
+Dark Patterns: 13 Banned Tricks to Check If You Take Payments Online
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode one: Dark patterns. Thirteen banned tricks to check, if you take payments online. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+What is a dark pattern?
+
+Let us start with a plain meaning. A dark pattern is a design, in a website or an app, that tricks people into something they did not mean to do. They buy an extra they never chose. They pay a fee they did not see. Or they stay in a plan they wanted to leave. In November twenty twenty-three, India's consumer protection authority issued guidelines that name thirteen dark patterns. The guidelines say that no person, including any platform, shall engage in them.
+
+
+Does this apply to you?
+
+Does this apply to you? Taking payments online is the common sign. If customers in India can buy, book or subscribe on your website or your app, the answer is probably yes. But payment is not the legal test. The rules cover goods and services sold online. So a store that takes orders online, and collects cash on delivery, is covered too. It is not only shops. Tickets, hotel rooms, courses and software all count. If your website only collects enquiries, it is less clear, and you should ask a lawyer.
+
+
+One checkout, four tricks
+
+Look at one checkout, from a store we made up. A cotton kurta, for eight hundred and ninety-nine rupees. Now count the tricks. One: only two left, with a timer running. If that is not true, it is false urgency. Two: shipping protection, already ticked. The buyer never chose it. That is basket sneaking. Three: a platform fee that was not shown with the first price. That is drip pricing. And four: the button to say no reads, no thanks, I like paying more. That makes the buyer feel foolish, and it is called confirm shaming. Four tricks, on one small screen.
+
+
+Tricks that push
+
+The next group is tricks that push. Forced action means making people do something unrelated before they can buy, such as joining a newsletter to buy a shirt. Nagging means asking again and again, for example to download your app. Interface interference is a design that hides one choice behind another. Think of a big, bright yes, and a pale, tiny no. And a trick question uses confusing words, like a double negative, so that people pick the answer they did not want.
+
+
+Tricks in payments and plans
+
+Then come tricks in payments and plans. A subscription trap makes joining easy, and leaving hard. The way out is long, hidden or confusing. The one called SaaS billing is about software and other plans that renew. A free trial turns into a paid plan, and nobody tells the customer. Bait and switch means offering one thing and serving another. The cheap item turns out to be out of stock at the last step, and a more expensive one appears in its place.
+
+
+Tricks that hide what something is
+
+The last two hide what something really is. A disguised advertisement is an ad that looks like something else, such as a customer review, or a news article. Rogue malware is the most serious one. A false warning says your computer has a virus, and sells you a fake cleaner. Or a link promises something free, and installs harmful software. That makes thirteen. And the list can grow, because the authority can name more.
+
+
+What is not a dark pattern
+
+Now, what is not a dark pattern? Saying only two left is fine, when the stock really is two. A delivery charge that you clearly disclose at the time of purchase is not basket sneaking. Neither is a free sample in the box. And a sale can have a closing time, if it is a real one. So here is a simple way to think about it. Is it true? Is it shown clearly? And did the customer choose it? That is our reading, and the facts of each case matter.
+
+
+Try it today: ten minutes, on a phone
+
+Here is something to try today. It takes about ten minutes, on a phone. Open your own store in a private window, like a new customer. Choose one item, and write down the first price you see. Go up to the payment step, and compare the total, line by line. Look for anything that is already ticked. Try to say no to an offer. And if you sell a plan, try to cancel it. Take a dated screenshot of anything you would change. From the first of January, twenty twenty-seven, a check like this becomes a yearly duty, and that is our next episode.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

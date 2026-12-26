@@ -1,0 +1,58 @@
+Hidden Charges at Checkout: Basket Sneaking on Shopping and Travel Sites
+Dark Patterns in India: for websites and apps that sell online, episode 7 of 11
+
+Hidden Charges at Checkout: Basket Sneaking on Shopping and Travel Sites
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode seven: Hidden charges at checkout. Basket sneaking on shopping and travel sites. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+One item chosen, two on the bill
+
+Picture a customer booking a flight. They choose one ticket. At the payment step, the total is higher than they expected. They look again, and there is travel insurance on the bill. They never chose it. It was already ticked. Many people do not look again. They pay, and find out later, or never. That is what this episode is about.
+
+
+What basket sneaking means
+
+The name is basket sneaking. It is dark pattern number two. It means adding extra items at checkout, without the user's consent, so that they pay more than the price of what they chose. The extra can be a product, or a service. It can also be a payment to charity. A good cause does not change it. If the customer did not choose the donation, it still counts.
+
+
+The Guidelines' own examples
+
+The guidelines give three examples. In the first, a paid extra goes into the cart through a box that is already ticked. In the second, someone buys a single salon service, and a subscription is added at checkout. In the third, travel insurance is added while someone buys a flight ticket. Notice that none of these is hidden completely. The line is there on the screen. What is missing is the customer's choice.
+
+
+What is not basket sneaking
+
+Some things are not basket sneaking. Free samples are fine, and so are free extra services. So are necessary fees that you disclose at the time of purchase, such as delivery charges, gift wrapping, or government taxes. But be careful. A fee that appears late can still be a different dark pattern, called drip pricing. That was episode five. The short version: do not add what they did not choose, and do not hide what they must pay.
+
+
+An older rule about ticked boxes
+
+There is also a rule that is older than the guidelines. Since twenty twenty, the e-commerce rules have said that consent to buy needs a clear action by the customer. You cannot record it automatically. The rule names pre-ticked boxes as an example. So a paid extra that is already ticked is a problem in two places: in the guidelines, and in the rules.
+
+
+Where extras creep in
+
+Most owners do not plan this. It creeps in. An add-on app for your store has a setting, and the setting was on. An insurance partner supplies a box, and it comes ticked. Or a donation, a tip, gift wrap, or priority delivery is selected to start with. Someone may have switched it on years ago, and left the company. But the customer sees it as your shop.
+
+
+How to fix it
+
+The fix is usually small. Leave every paid extra unticked. Show its price, right next to the box. Make saying no as easy as saying yes. And if the box comes from a partner, ask them in writing for a version that starts empty. You can still offer the extra. People who want it will tick it, and they will not feel cheated.
+
+
+Check your own cart
+
+Check your own cart today. Add one item, on a phone. Go to the payment step without touching any box. Then count the lines on the bill. You should see one item, plus the fees and tax that you disclosed. If there is anything else, find out who added it, and switch it off.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

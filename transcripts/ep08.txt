@@ -1,0 +1,58 @@
+Lowest Price in 30 Days: India's New Discount Rule for Online Stores
+Dark Patterns in India: for websites and apps that sell online, episode 8 of 11
+
+Lowest Price in 30 Days: India's New Discount Rule for Online Stores
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode eight: Lowest price in thirty days. India's new discount rule for online stores. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+“Was ₹1,999, now ₹899”
+
+You have seen this many times. It was one thousand nine hundred and ninety-nine rupees. Now it is eight hundred and ninety-nine. It looks like a great deal. But was it ever sold at the higher price? If not, there is no discount. There is only a number with a line through it. India has a new rule about this, and it changes how every sale banner must work.
+
+
+The rule from 1 January 2027
+
+The rule starts on the first of January, twenty twenty-seven. When a price reduction is announced on a platform, the prior price must be shown along with the reduced price. It covers goods, and it covers services. So it reaches a shirt, a hotel room and an online course. It speaks of the e-commerce entity, or the seller. So sellers on a marketplace should pay attention as well.
+
+
+What is the prior price?
+
+What is the prior price? The rule calls it the lowest price, thirty days prior to the announcement. We read that as the lowest price at any time in those thirty days. So it is not the MRP. It is not the price that you charged most often. It is the lowest one, even if it lasted for a single day. That is our reading, and it is the careful one to follow.
+
+
+Three examples
+
+Three examples. In all three, the new price is eight hundred and ninety-nine. In the first, you charged twelve hundred all month. The prior price is twelve hundred. In the second, you charged twelve hundred, but for one weekend it was nine hundred and ninety-nine. The prior price is nine hundred and ninety-nine. In the third, the MRP is fifteen hundred, but you sold it at eleven hundred. The prior price is eleven hundred, and not the MRP.
+
+
+Back-to-back sales
+
+Watch out for one sale after another. Say you sell at eight hundred and ninety-nine this week. Then you go back to twelve hundred. Two weeks later you announce eight hundred and ninety-nine again. The lowest price in the last thirty days was already eight hundred and ninety-nine. So there is no reduction to show. If you run a sale every week, plan for this now.
+
+
+The record you need
+
+None of this works without a record. You need one price a day, for each item, with the date. If sizes or colours have different prices, keep them separately. A spreadsheet is enough for a small store, and most store software can export prices. The rule does not say how long to keep it. We suggest at least a year. So start today. Your next sale will need thirty days of prices behind it.
+
+
+What the rule does not spell out
+
+The rule leaves some questions open. What about a new product, that has been on sale for less than thirty days? Our reading is to show the lowest price since launch, and to say so. What about coupons, and bank offers? The rule does not mention them. Showing the prior price there too is the safer choice. For your own case, ask a lawyer.
+
+
+Before your next sale
+
+Before your next sale, do four things. Look up the lowest price in the last thirty days, item by item. Put that number in the was field, and not the MRP. If the new price is not lower, do not call it a reduction. And save a dated screenshot of the sale page. A discount that people can trust is worth more than a bigger one that they do not.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

@@ -1,0 +1,58 @@
+Fake Countdown Timers: What Online Stores and Ticket Sites Must Avoid
+Dark Patterns in India: for websites and apps that sell online, episode 9 of 11
+
+Fake Countdown Timers: What Online Stores and Ticket Sites Must Avoid
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode nine: Fake countdown timers. What online stores and ticket sites must avoid. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+The timer that starts again
+
+Offer ends in ten minutes. The numbers are running down. You feel your heart beat a little faster. Then you refresh the page, and the timer starts again, from ten minutes. Nothing was ending. The clock was only there to hurry you. This is one of the easiest tricks to add to a store, and one of the easiest to catch.
+
+
+What false urgency means
+
+The guidelines call this false urgency. It is number one on their list. It means falsely stating, or implying, that something is urgent or scarce, so that a person is misled into buying or acting at once. It includes showing false popularity. And it includes saying that stock is more limited than it really is. The key word is false.
+
+
+The Guidelines' own examples
+
+Here is their own example. Only two rooms left! Thirty others are looking at this right now. The guidelines call this presenting false data on high demand, without appropriate context. They also mention a sale that is described as exclusive, for a limited time, and only for a select group of users, to create false pressure. Hotels and ticket sites, listen closely. This language is everywhere in your industry.
+
+
+When urgency is fine
+
+Urgency is not wrong in itself. If the sale really ends at midnight, and the price really goes up, say so. If the stock count comes from your stock system, show it. A concert has a date. A batch has a start. A flight has a last seat. True urgency helps the customer decide. That is our reading of where the line is.
+
+
+Four questions for every timer
+
+For every timer, and every message about stock or demand, ask four questions. What exactly ends? When does it end, by date and time? What happens after that? And where does the number come from? If your team cannot answer all four, take it down. If they can, write the answers in your self-audit record. That is your evidence that the message is true.
+
+
+Where the fakes come from
+
+Very often, nobody decided to lie. A countdown add-on starts again for each visitor, because that is its normal setting. A theme arrives with sample numbers, and nobody took them out. A message about people viewing this item is made from random numbers. Or low stock appears on every product, all the time. So look at your add-ons first. That is where you are most likely to find it.
+
+
+Say it honestly
+
+You can still be clear about time, without a trick. Instead of a running clock with no meaning, give the day and the hour when the price changes. Instead of thirty people are looking at this, show the real number left in stock, and only when it is true. It is calmer. And a customer who checks will find that you told the truth.
+
+
+Test it yourself
+
+Test it yourself. Open the page in a private window, and write down what the timer says. Refresh, and compare. Try another phone, and compare. Then come back after the timer should have ended. If the same offer is still there, with a new clock, a customer can see that as well as you can.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

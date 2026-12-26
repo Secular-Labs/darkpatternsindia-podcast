@@ -1,0 +1,53 @@
+E-Commerce Rules 2026: What Websites and Apps That Sell Online Must Change
+Dark Patterns in India: for websites and apps that sell online, episode 2 of 11
+
+E-Commerce Rules 2026: What Websites and Apps That Sell Online Must Change
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode two: E-commerce rules, twenty twenty-six. What websites and apps that sell online must change. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+One date: 1 January 2027
+
+There is one date to remember. The first of January, twenty twenty-seven. That is when India's amended e-commerce rules start. They were published in September twenty twenty-six, and they change the rules that have applied since twenty twenty. The older rules stay in force. So some of what you hear today is new, and some should already be in place. And we found no exemption for small businesses in the text.
+
+
+A yearly self-audit, with a certificate
+
+The first change is the biggest. Every e-commerce entity must follow the dark patterns guidelines, check its own platform every year, and display a certificate prominently. The certificate says that the platform is free from dark patterns. The rule calls this a self-audit, so it is your own check, and your own statement. The next episode goes through it, step by step.
+
+
+Discounts: show the prior price
+
+The second change is about discounts. When you announce a price reduction, you must show the prior price next to the reduced price. The prior price is the lowest price in the thirty days before you announced the reduction. As we read it, that is not the MRP. You cannot do this without a record of your prices. So start saving them now. Episode eight has worked examples.
+
+
+Complaints and business details
+
+Third, complaints. Your grievance officer must acknowledge a complaint within forty-eight hours, and resolve it within one month. Those limits are not new. What is new is that the customer must also get a copy of the complaint, as you recorded it. And your site must clearly show who you are: your legal name, the address of your head office and all branches, your website details, and how to reach customer care and your grievance officer.
+
+
+Also new for every business
+
+There are a few more. You must become a partner in the National Consumer Helpline's process. Until now, the rule only asked for your best effort. Sponsored listings must be clearly labelled. You must not mislead people by manipulating search results. The seller's name on an invoice must be in the same size as your own. And for imported goods, show the importer's details and the full name of the country of origin.
+
+
+If you run a marketplace
+
+If other businesses sell on your platform, you have extra duties. Explain the main things that decide ranking, with the most important first, in plain words. Show more details about each seller. Do not use customer information to sell goods under a brand name you share, unless the customer clearly agreed. And do not charge bundled fees for services unrelated to the platform. Loyalty and membership programmes are outside that last one.
+
+
+Your first week
+
+So where do you begin? Here is a plan for your first week. One: put your business and grievance details on one page, and link it from every footer. Two: start saving your prices, every day. Three: walk through your own site as a customer, on a phone. Four: remove anything that is already ticked. Five: decide who will sign your self-audit. Do these five, and the rest becomes much easier.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

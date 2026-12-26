@@ -1,0 +1,58 @@
+Grievance Officer: What Every Website or App That Sells Online Must Show
+Dark Patterns in India: for websites and apps that sell online, episode 6 of 11
+
+Grievance Officer: What Every Website or App That Sells Online Must Show
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode six: Grievance officer. What every website or app that sells online must show. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+Who is a grievance officer?
+
+A grievance officer is the named person in your business who answers for customer complaints. Since twenty twenty, the rules have said that every e-commerce entity must appoint one. In a small business, our reading is that this can be someone who already works for you, or the owner. What matters is that it is a real person, and that customers can find them.
+
+
+What your site must show
+
+What must your site show? The officer's name. Their designation, which means their role. And their contact details. A form alone, with no name, does not give people that. The amended rule, from January twenty twenty-seven, asks for contact details such as email, landline and mobile numbers, for customer care and for the grievance officer. And it wants them displayed prominently, at an appropriate place.
+
+
+The clock starts at once
+
+When a complaint comes in, the clock starts. Within forty-eight hours, acknowledge it. Within one month of receiving it, resolve it. From the first of January, twenty twenty-seven, there is one more step. Give the customer a copy of the complaint, as your officer recorded it. The easy way is to send the copy with your first reply. Then one message does both jobs.
+
+
+How common is the gap?
+
+How many businesses get this right? In November twenty twenty-six, The Policy Edge published a check of eighty-one Indian store websites, by Atharv Vihan. Only twenty-six named a grievance officer with contact details. Eight mentioned an officer, but gave no contact details. Forty-seven showed neither, on the pages that were examined. So this is a common gap, and it is one of the easiest to close.
+
+
+If the customer is still stuck
+
+What if a customer writes to you, and is still stuck? They can go to the National Consumer Helpline. The number is one nine one five, and the lines are open from eight in the morning until eight in the evening. The helpline passes the complaint to the company, and tracks what happens. It is a step before any court case. If you are the company, it is far better to hear it from the customer first.
+
+
+Your part: become a partner
+
+The business has a part here as well. Partner companies receive complaints directly from the helpline. Until now, the rule asked you to join on a best effort basis. From the first of January, twenty twenty-seven, it says that every e-commerce entity shall become a partner. The helpline's own website still described joining as voluntary when we read it in December twenty twenty-six, and it says there is no charge. You can register on that website.
+
+
+A complaints page that works
+
+A good complaints page is short. Put it on one page, linked from every footer, and inside your app. Give the name, the role, the email and the phone number. Say what will happen, and by when. And give every complaint a ticket number, so that people can follow it. For businesses that sell their own goods or services, that number has been in the rules since twenty twenty.
+
+
+Test it with your own complaint
+
+Now test it. Ask a friend to find your grievance officer, on a phone, and see how long it takes. Then send a complaint to that address yourself. Note when the reply comes, and whether it includes a copy. If the message went to a mailbox that nobody reads, you have just found your most important fix.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

@@ -1,0 +1,73 @@
+Dark Patterns Audit: What DarkPatternsIndia.com Does, and How to Get Help
+Dark Patterns in India: for websites and apps that sell online, episode 11 of 11
+
+Dark Patterns Audit: What DarkPatternsIndia.com Does, and How to Get Help
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode eleven: Dark patterns audit. What we do, and how to get help. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+You can do this yourself
+
+This is the last episode of the season. And it starts with something you may not expect from us. You can do your self-audit yourself. The rule does not ask you to hire anyone, and episodes one to ten are the guide. But if you would like a second pair of eyes, or you do not have the time, this episode explains in detail what we do, what we do not do, and how to get help.
+
+
+Who we are, and what we are not
+
+First, who we are. Dark Patterns India is a private service of DJAX Technologies Private Limited, an Indian company registered in two thousand and eight. It is developed by Secular Labs. And here is what we are not. We are not a government body, and we do not act for the consumer protection authority. We are not a law firm. And we do not certify anyone. If somebody tells you that they are the official auditor for this rule, ask them to show you where the rule says so.
+
+
+What is free, for everyone
+
+A lot of what we do is free, and needs no sign-up. There is a free scan of your website. There is a page on each of the thirteen patterns, with examples and fixes. The rules are there in plain words, with links to the official text. We have guides by industry, and guides for Shopify, WooCommerce, Magento, Wix and custom-built sites. You can also read a sample certificate, a sample report, and our own studies of Indian online stores.
+
+
+Start with the free scan
+
+The best place to start is the free scan. It reads up to five public pages, and up to four policy pages. It tells you how many possible problems it saw, shows two of them in full, and lists the business details that it found. But know its limits. It does not go through your cart or checkout. It cannot see pages behind a sign-in, or mobile apps. It cannot know whether a message like only two left is true. And no person has reviewed it. So a clean free scan does not mean that everything is fine. It is a first look.
+
+
+Which check fits you?
+
+If you want more than the free scan, choose the check that fits. For your own website, there is the basic audit. If you have a cart or a booking flow, add the buyer path check. We go through it like a buyer, and stop before payment. For an Android or iPhone app, a person tests it on a real phone. And if you sell only on a marketplace, we check your listings. The plans page has the current details and prices.
+
+
+What each check tests
+
+Now a point that many sellers of audits would rather not say. No package tests everything. The free scan looks for parts of nine patterns, with software only. The basic audit tests those nine, a person reviews them, and we record your own answers on the other four. With the buyer path check, we test eleven, because bait and switch, and drip pricing, show up on the way to payment. The last two, disguised advertisements and rogue malware, always need your answer. The app check covers all thirteen, tested by us or answered by you.
+
+
+What is in the report
+
+What do you get? A report that your team can act on. For each finding, it shows what we saw, with a screenshot, the page and the time. It says which pattern or rule it relates to. And it gives the exact change that we suggest. It also says what we could not check, and why. Your own answers are kept apart from what we saw, so nobody can mix them up. There is a sample report on our website, for a store that we made up.
+
+
+How an audit works
+
+An audit has five steps. One: you order, and show us that the website is yours, with a small file or a tag. Two: we check your pages, and a person reviews every finding. You also answer questions about things that we cannot see from outside, such as how you handle complaints. Three: you get the report, within two working days of our seeing your payment and that proof. Four: you fix what we found, and we check again, once, within thirty days. Five: you sign your declaration.
+
+
+Your certificate: how we help
+
+Now the part that most people ask about: the certificate. The rule asks you to display one, and it is your own declaration. Here is how we help. We prepare the draft. It has your business name, the website or app, the period that was checked, the date, and what was not covered. You read every line, sign it in your business's name, and display it, for example on your home page. We do not hand it over while a serious issue is open. It must be fixed first, or our reviewer must accept your explanation. An untrue certificate can hurt you more than a missing one.
+
+
+If you want more help
+
+Some businesses do not have a developer. For them, there is Fix Assist. We can guide your developer on a call, or make the changes ourselves, with your approval for each one. A separate team makes the fixes, and not the reviewer who checks them. There is also monitoring: a regular scan of your public pages, and a reminder before your next yearly audit. Both are optional, and buying them does not change what we find.
+
+
+What we will not do
+
+Now, what we will not do. We will not issue a government certificate, or a compliance certificate. We will not tell you that your website has no problems at all, because nobody can promise that. We will not publish your results. And we will not renew your plan or charge you automatically. It would be strange for us, of all people, to do that.
+
+
+Ask us a question first
+
+If you are not sure what you need, you do not have to buy anything. Run the free scan. Look at the sample report, to see what you would get. Or ask us a question first. There is a short form on our website, and asking is free. That is the end of season one. We hope that it helps you to find a trick or two on your own site, before your customers do.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.

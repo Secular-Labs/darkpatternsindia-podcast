@@ -1,0 +1,58 @@
+Pre-Ticked Checkbox: What We Found at 38 Indian Online Store Checkouts
+Dark Patterns in India: for websites and apps that sell online, episode 10 of 11
+
+Pre-Ticked Checkbox: What We Found at 38 Indian Online Store Checkouts
+
+Welcome to Dark Patterns in India, the podcast for websites and apps that sell online, from DarkPatternsIndia.com. This is episode ten: Pre-ticked checkbox. What we found at thirty-eight Indian online store checkouts. This episode is read by a computer-generated voice, from a script written by our team.
+
+
+The small box at checkout
+
+At many checkouts, there is a small box near the email field. It says something like: email me with news and offers. Most people never notice it. But there is a simple question to ask. Did the customer tick that box, or was it already ticked for them? In December twenty twenty-six, we went and looked.
+
+
+What we did
+
+We took sixty Indian stores that sell directly to consumers. On the twentieth of December, a script visited each one once, as a guest, the way it looks on a phone. It chose one product and went to checkout, and it stopped before any personal details. We reached a real checkout screen on thirty-eight of them. Software tools that use AI read the screenshots, and then one person looked through all of them.
+
+
+What we found
+
+Here is the result. On twenty-six of the thirty-eight checkouts, the marketing box was already ticked. On seven, the box was there, but empty, so the customer could choose. And five had no such box. So on about two out of three checkouts, the choice had been made before the customer arrived.
+
+
+By checkout provider
+
+We also looked at which checkout software each store used. On Shopify's own checkout, fourteen of twenty boxes were already ticked. On GoKwik, seven of eight. On the other providers that we saw, five of five. These are small numbers, so please do not read them as a ranking. They only tell us where a store owner should go and look.
+
+
+What this is not
+
+Now, what this is not. The guidelines name thirteen dark patterns, and a ticked marketing box is not one of the examples they give. So we do not call these stores guilty of anything. We report it as a separate finding. It is different from a paid extra that is already ticked, which we covered in episode seven. And it is different from consent to buy, which cannot be recorded with a pre-ticked box at all.
+
+
+It is a setting
+
+The most useful finding is this one. Of the seven stores with an empty box, six used Shopify's checkout. That is the same software as most of the stores with a ticked box. So the software did not force it. It is a setting, and each store can choose. Many owners may simply not know that the setting is there.
+
+
+How to change it
+
+How do you change it? On Shopify, open settings, and then checkout. Find the marketing options, and turn off the one that selects the box in advance. On another provider, ask them how to show the box empty, and get the answer in writing. Then place a test order on a phone, signed out, and check that the box starts empty. Keep a dated screenshot for your records.
+
+
+The limits of our study
+
+And here are the limits. The stores were not chosen at random, so this is not a figure for all of India. It was one visit to each store, for one product, on one day. The study is an open report. It has not been peer reviewed. And we sell dark pattern audits, so we have an interest, and you should know that. We plan to repeat it with the same stores in late January.
+
+
+Check your own website
+
+To check your own website, start with the free scan at DarkPatternsIndia.com. It reads up to five public pages, and up to four policy pages, and needs no sign-up. The page for this episode is linked in the description. If you need more help, we check websites, apps and marketplace listings, show you what we found, and help you prepare your own yearly self-audit declaration.
+
+
+Your certificate, and who we are
+
+One thing to remember about the yearly certificate. It is your own declaration. Your business makes it, and your business signs it. Nobody else can issue it for you, and that includes us. What we do is help companies prepare it: the checks, the evidence, the fixes, and the draft for you to sign. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. We are not a government website, and we do not issue government or compliance certificates. This episode is general information, not legal advice, so read the official rules, linked in the description. Thank you for listening.
+
+Your self-audit certificate is your own declaration, signed in your business's name. We help companies prepare it: the checks, the evidence, the fixes and the draft. Dark Patterns India is a private service of DJAX Technologies Private Limited, developed by Secular Labs. It is not a government website, and we do not issue government or compliance certificates. Read by a computer-generated voice, from a script written by our team. General information, not legal advice: please read the official rules. Rules read on 25 December 2026.
